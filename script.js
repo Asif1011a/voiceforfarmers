@@ -1,5 +1,5 @@
 const RAG_API_URL = "http://localhost:5000/query";
-const ELEVENLABS_API_KEY = "YOUR_ELEVENLABS_API_KEY_HERE"; // Replace with your API key
+const ELEVENLABS_API_KEY = process.env.ELEVENLABS_API_KEY || "YOUR_API_KEY_HERE";
 
 let sessionId = null;
 let selectedLanguage = null;

@@ -1,3 +1,14 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# API Keys and credentials
+*_key.txt
+*_token.txt
+credentials.json
+secrets.json
+
 # Python
 __pycache__/
 *.py[cod]
@@ -7,25 +18,53 @@ __pycache__/
 env/
 venv/
 ENV/
-.venv
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Model cache
+# Cache
 .cache/
+*.cache
+.pytest_cache/
+
+# Large model files
 rag_model/*.npy
 rag_model/faiss.index
+rag_model/embeddings.npy
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
 
 # OS
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# Environment variables
-.env
