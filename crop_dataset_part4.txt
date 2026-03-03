@@ -1,0 +1,209 @@
+=== CROP 16: CHILLI (PEPPER) ===
+
+Chilli - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced branching, small fruits, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).
+- Side dressing with 30 kg N/ha at fruit set.
+- Foliar spray of 1% urea at vegetative stage.
+
+Chilli - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, fruit drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350 kg/ha at transplanting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Chilli - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit color, reduced pungency, blossom end rot.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium nitrate 5 kg/ha as foliar spray.
+
+Chilli - Calcium Deficiency
+Symptoms: Blossom end rot on fruits, tip burn on young leaves, fruit cracking, poor fruit quality.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture.
+
+Chilli - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, upward curling of leaves, premature leaf drop.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 30-40 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400 kg/ha.
+
+=== CROP 17: BRINJAL (EGGPLANT) ===
+
+Brinjal - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin stems, small fruits, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).
+- Side dressing with 30 kg N/ha at fruit set.
+- Foliar spray of 1% urea at vegetative stage.
+
+Brinjal - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, small fruits.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at transplanting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Brinjal - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit quality, uneven fruit color.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium sulfate 60 kg/ha.
+
+Brinjal - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 30-40 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400 kg/ha.
+
+Brinjal - Boron Deficiency
+Symptoms: Flower drop, poor fruit set, fruit cracking, corky tissue in fruits, reduced yield.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10 kg/ha as basal application.
+- Foliar spray of 0.2% borax at flowering stage.
+- Soil application of solubor 5 kg/ha.
+
+=== CROP 18: CABBAGE ===
+
+Cabbage - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small heads, loose heads, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 120-150 kg/ha in split doses (30% at transplanting, 35% at 30 DAT, 35% at head formation).
+- Side dressing with 40 kg N/ha at head initiation.
+- Foliar spray of 1% urea at vegetative stage.
+
+Cabbage - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed head formation, small heads.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350 kg/ha at transplanting.
+- Foliar spray of 2% DAP at 30 DAT.
+
+Cabbage - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, loose heads, poor head quality, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl at head formation stage.
+- Use potassium sulfate 60 kg/ha.
+
+Cabbage - Calcium Deficiency
+Symptoms: Tip burn on inner leaves, brown spots on leaves, poor head quality, internal browning.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at head formation.
+- Maintain consistent soil moisture.
+
+Cabbage - Boron Deficiency
+Symptoms: Hollow stems, brown heart (internal browning), cracked stems, poor head quality.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10-12 kg/ha as basal application.
+- Foliar spray of 0.2% borax at head formation stage.
+- Soil application of solubor 5 kg/ha.
+
+=== CROP 19: CAULIFLOWER ===
+
+Cauliflower - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small curds, loose curds, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 120-150 kg/ha in split doses (30% at transplanting, 35% at 30 DAT, 35% at curd initiation).
+- Side dressing with 40 kg N/ha at curd formation.
+- Foliar spray of 1% urea at vegetative stage.
+
+Cauliflower - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed curd formation, small curds.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350 kg/ha at transplanting.
+- Foliar spray of 2% DAP at 30 DAT.
+
+Cauliflower - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, loose curds, poor curd quality, discoloration.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl at curd formation stage.
+- Use potassium sulfate 60 kg/ha.
+
+Cauliflower - Boron Deficiency
+Symptoms: Hollow stems, brown curds, bitter taste, poor curd quality, reduced marketability.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10-12 kg/ha as basal application.
+- Foliar spray of 0.2% borax at curd initiation stage.
+- Soil application of solubor 5 kg/ha.
+
+Cauliflower - Molybdenum Deficiency
+Symptoms: Whiptail (narrow, strap-like leaves), poor curd formation, stunted growth.
+Cause: Molybdenum deficiency, common in acidic soils.
+Solutions:
+- Foliar spray of 0.1% sodium molybdate.
+- Apply ammonium molybdate 1-2 kg/ha.
+- Lime application to raise soil pH to 6.5-7.0.
+
+=== CROP 20: GRAPES ===
+
+Grapes - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced vine vigor, small berries, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 200-250g per vine in split doses (Feb-March and May-June).
+- Foliar spray of 1% urea after fruit set.
+- Apply organic manures 15-20 kg per vine annually.
+
+Grapes - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, poor fruit set.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 200-250g per vine at flowering.
+- Use SSP 600-800g per vine annually.
+- Apply rock phosphate 500g per vine.
+
+Grapes - Potassium Deficiency
+Symptoms: Yellowing and scorching of leaf margins, poor fruit color, low sugar content, reduced quality.
+Cause: Potassium deficiency (critical for fruit quality).
+Solutions:
+- Apply MOP 300-400g per vine in split doses.
+- Foliar spray of 1% KCl at fruit development stage.
+- Use potassium sulfate 250g per vine.
+
+Grapes - Zinc Deficiency
+Symptoms: Small leaves, short internodes, chlorotic leaves, poor fruit set, shot berries.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 100-150g per vine annually.
+- Foliar spray of 0.5% ZnSO4 at bud break and fruit set.
+- Soil application around vine base.
+
+Grapes - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, yellow leaves with green veins, reduced growth.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 25-50g per vine.
+- Soil acidification with sulfur 200g per vine.

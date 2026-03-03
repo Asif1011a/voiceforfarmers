@@ -1,0 +1,293 @@
+=== CROP 36: JUTE ===
+
+Jute - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin stems, poor fiber quality, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (50% at 15 DAS, 50% at 30 DAS).
+- Side dressing with 30 kg N/ha at vegetative stage.
+- Foliar spray of 2% urea at 45 DAS.
+
+Jute - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed maturity, weak fiber.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Band placement near seed row.
+
+Jute - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak stems, poor fiber quality, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 50-60 kg/ha at sowing.
+- Foliar spray of 1% KCl at 30 and 45 DAS.
+- Use potassium sulfate 40 kg/ha.
+
+Jute - Zinc Deficiency
+Symptoms: Chlorotic leaves, stunted growth, reduced fiber length, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 DAS.
+- Seed treatment with zinc solution.
+
+Jute - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, poor fiber quality, reduced yield.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at sowing.
+- Use ammonium sulfate 100 kg/ha.
+- Apply elemental sulfur 25 kg/ha.
+
+=== CROP 37: TEA ===
+
+Tea - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, reduced shoot growth, small leaves, poor quality, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (monthly applications during growing season).
+- Foliar spray of 1% urea after each plucking round.
+- Apply ammonium sulfate 150 kg/ha annually.
+
+Tea - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced shoot growth, low yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 200-250 kg/ha annually.
+- Use SSP 150 kg/ha in split doses.
+- Apply bone meal 100 kg/ha.
+
+Tea - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, poor shoot quality, reduced yield, low quality.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl monthly during growing season.
+- Use potassium sulfate 60 kg/ha.
+
+Tea - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, reduced shoot growth, poor quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 40-50 kg/ha annually.
+- Foliar spray of 2% MgSO4 solution monthly.
+- Use dolomitic limestone 500 kg/ha.
+
+Tea - Zinc Deficiency
+Symptoms: Small leaves, chlorotic leaves, stunted shoot growth, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25-30 kg/ha annually.
+- Foliar spray of 0.5% ZnSO4 after each plucking.
+- Soil application around bush base.
+
+=== CROP 38: COFFEE ===
+
+Coffee - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, reduced shoot growth, small berries, low yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 150-200g per plant in split doses (March, June, September).
+- Foliar spray of 1% urea after flowering.
+- Apply organic manures 10-15 kg per plant annually.
+
+Coffee - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced flowering, berry drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 200-250g per plant annually.
+- Use SSP 300-400g per plant in split doses.
+- Apply bone meal 150g per plant.
+
+Coffee - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, berry drop, poor bean quality, die-back.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 200-250g per plant in split doses.
+- Foliar spray of 1% KCl at berry development stage.
+- Use potassium sulfate 150g per plant.
+
+Coffee - Zinc Deficiency
+Symptoms: Small leaves, rosetting, interveinal chlorosis, reduced berry formation.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 50-75g per plant annually.
+- Foliar spray of 0.5% ZnSO4 at flowering and berry set.
+- Soil application around plant base.
+
+Coffee - Boron Deficiency
+Symptoms: Die-back of shoots, berry drop, hollow beans, poor bean quality, reduced yield.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 25-30g per plant annually.
+- Foliar spray of 0.2% borax at flowering stage.
+- Soil application around plant base.
+
+=== CROP 39: RUBBER ===
+
+Rubber - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, reduced growth, thin bark, low latex yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 300-400g per tree in split doses (March, June, September).
+- Foliar spray of 1% urea during growing season.
+- Apply organic manures 20-25 kg per tree annually.
+
+Rubber - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced growth, low latex yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 400-500g per tree annually.
+- Use SSP 600-800g per tree in split doses.
+- Apply bone meal 300g per tree.
+
+Rubber - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, bark cracking, low latex yield, poor quality.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 400-500g per tree in split doses.
+- Foliar spray of 1% KCl during growing season.
+- Use potassium sulfate 300g per tree.
+
+Rubber - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, premature leaf fall, reduced latex yield.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 200-250g per tree annually.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 2-3 kg per tree.
+
+Rubber - Zinc Deficiency
+Symptoms: Small leaves, rosetting, chlorotic leaves, reduced growth, low latex yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 100-150g per tree annually.
+- Foliar spray of 0.5% ZnSO4 during growing season.
+- Soil application around tree base.
+
+=== CROP 40: COCONUT ===
+
+Coconut - Nitrogen Deficiency
+Symptoms: Pale yellow fronds, stunted growth, small nuts, reduced yield, poor copra quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 1-1.5 kg per palm in split doses (quarterly applications).
+- Foliar spray of 1% urea on crown.
+- Apply organic manures 25-30 kg per palm annually.
+
+Coconut - Phosphorus Deficiency
+Symptoms: Dark green fronds, poor root development, delayed flowering, nut drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 1-1.5 kg per palm annually.
+- Use SSP 2-2.5 kg per palm in split doses.
+- Apply bone meal 1 kg per palm.
+
+Coconut - Potassium Deficiency
+Symptoms: Orange-yellow discoloration on frond tips, premature nut fall, small nuts, button shedding.
+Cause: Potassium deficiency (critical for coconut).
+Solutions:
+- Apply MOP 1.5-2 kg per palm in split doses (quarterly).
+- Foliar spray of 1% KCl on crown.
+- Use potassium sulfate 1.5 kg per palm.
+
+Coconut - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older fronds, orange-yellow discoloration, premature frond death.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 500-600g per palm annually.
+- Foliar spray of 2% MgSO4 solution on crown.
+- Use dolomitic limestone 2 kg per palm.
+
+Coconut - Boron Deficiency
+Symptoms: Corrugated leaves, nut drop, small nuts, poor copra quality, reduced yield.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 50-75g per palm annually.
+- Foliar spray of 0.2% borax on crown.
+- Soil application in basin around palm.
+
+=== CROP 41: ARECA NUT (BETEL NUT) ===
+
+Areca Nut - Nitrogen Deficiency
+Symptoms: Pale yellow fronds, stunted growth, small nuts, reduced yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 500-600g per palm in split doses (quarterly applications).
+- Foliar spray of 1% urea on crown.
+- Apply organic manures 15-20 kg per palm annually.
+
+Areca Nut - Phosphorus Deficiency
+Symptoms: Dark green fronds, poor root development, delayed flowering, nut drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 500-600g per palm annually.
+- Use SSP 1-1.5 kg per palm in split doses.
+- Apply bone meal 500g per palm.
+
+Areca Nut - Potassium Deficiency
+Symptoms: Yellowing of frond tips, premature nut fall, small nuts, reduced yield.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 800-1000g per palm in split doses (quarterly).
+- Foliar spray of 1% KCl on crown.
+- Use potassium sulfate 700g per palm.
+
+Areca Nut - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older fronds, yellowing, premature frond death.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 300-400g per palm annually.
+- Foliar spray of 2% MgSO4 solution on crown.
+- Use dolomitic limestone 1.5 kg per palm.
+
+Areca Nut - Boron Deficiency
+Symptoms: Nut drop, small nuts, poor quality, reduced yield, corrugated leaves.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 30-40g per palm annually.
+- Foliar spray of 0.2% borax on crown.
+- Soil application in basin around palm.
+
+=== CROP 42: CASHEW ===
+
+Cashew - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, reduced shoot growth, small nuts, low yield, poor kernel quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 500-600g per tree in split doses (March and September).
+- Foliar spray of 1% urea after flowering.
+- Apply organic manures 15-20 kg per tree annually.
+
+Cashew - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced flowering, nut drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 500-600g per tree annually.
+- Use SSP 1-1.5 kg per tree in split doses.
+- Apply bone meal 500g per tree.
+
+Cashew - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, nut drop, poor kernel quality, low yield.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 500-600g per tree in split doses.
+- Foliar spray of 1% KCl at nut development stage.
+- Use potassium sulfate 400g per tree.
+
+Cashew - Zinc Deficiency
+Symptoms: Small leaves, rosetting, chlorotic leaves, reduced nut formation, low yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 100-150g per tree annually.
+- Foliar spray of 0.5% ZnSO4 at flowering and nut set.
+- Soil application around tree base.
+
+Cashew - Boron Deficiency
+Symptoms: Die-back of shoots, nut drop, poor kernel development, reduced yield.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 30-40g per tree annually.
+- Foliar spray of 0.2% borax at flowering stage.
+- Soil application around tree base.

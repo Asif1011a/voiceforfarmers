@@ -1,0 +1,335 @@
+=== CROP 21: BARLEY ===
+
+Barley - Nitrogen Deficiency
+Symptoms: Pale yellow-green leaves, reduced tillering, stunted growth, thin stems, low grain yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (50% basal, 30% at tillering, 20% at booting).
+- Top dressing with 35 kg N/ha at crown root initiation.
+- Foliar spray of 2% urea at flag leaf stage.
+
+Barley - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed maturity, reduced grain size.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 90-100 kg/ha as basal dose.
+- Use SSP 350 kg/ha at sowing.
+- Band placement near seed zone for better uptake.
+
+Barley - Potassium Deficiency
+Symptoms: Yellowing and scorching of leaf tips, weak straw, lodging, shriveled grains.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 35-50 kg/ha at sowing.
+- Foliar spray of 1% KCl at tillering stage.
+- Use potassium sulfate 30 kg/ha.
+
+Barley - Zinc Deficiency
+Symptoms: Chlorotic streaks on leaves, stunted growth, delayed maturity, reduced grain yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 25-30 DAS.
+- Seed treatment with 4g ZnSO4 per kg seed.
+
+Barley - Manganese Deficiency
+Symptoms: Gray speck disease, interveinal chlorosis, brown spots on leaves, reduced yield.
+Cause: Manganese deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% manganese sulfate.
+- Apply MnSO4 10-15 kg/ha as basal application.
+- Soil acidification with sulfur application.
+
+=== CROP 22: MILLETS (BAJRA/PEARL MILLET) ===
+
+Millets - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin stems, small ear heads, low grain yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 60-80 kg/ha in split doses (50% basal, 50% at 30 DAS).
+- Side dressing with 25 kg N/ha at tillering.
+- Foliar spray of 2% urea at flag leaf stage.
+
+Millets - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, small ear heads.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Band placement of phosphorus fertilizer.
+
+Millets - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, weak stems, lodging, poor grain filling.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 30-40 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering stage.
+- Use potassium sulfate 25 kg/ha.
+
+Millets - Zinc Deficiency
+Symptoms: White or yellow bands on leaves, stunted growth, delayed maturity, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 DAS.
+- Seed treatment with zinc solution.
+
+Millets - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, yellow leaves with green veins, stunted growth.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 8-10 kg/ha.
+- Soil acidification with sulfur 150 kg/ha.
+
+=== CROP 23: SORGHUM (JOWAR) ===
+
+Sorghum - Nitrogen Deficiency
+Symptoms: Pale yellow leaves starting from lower leaves, stunted growth, small heads, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (50% basal, 50% at 30-35 DAS).
+- Side dressing with 30 kg N/ha at knee-high stage.
+- Foliar spray of 2% urea at flag leaf stage.
+
+Sorghum - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed maturity, small grains.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350 kg/ha at sowing.
+- Band placement near seed row.
+
+Sorghum - Potassium Deficiency
+Symptoms: Yellowing and necrosis of leaf margins, weak stalks, lodging, poor grain quality.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 40-50 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering stage.
+- Use potassium sulfate 35 kg/ha.
+
+Sorghum - Zinc Deficiency
+Symptoms: White or yellow bands on leaves, stunted growth, delayed flowering, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 and 45 DAS.
+- Seed treatment with 5g ZnSO4 per kg seed.
+
+Sorghum - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, striped appearance, stunted growth.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 10 kg/ha.
+- Soil acidification with sulfur 200 kg/ha.
+
+=== CROP 24: OATS ===
+
+Oats - Nitrogen Deficiency
+Symptoms: Pale yellow-green leaves, reduced tillering, stunted growth, low grain and fodder yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (50% basal, 50% at tillering).
+- Top dressing with 30 kg N/ha at 30 DAS.
+- Foliar spray of 2% urea at boot stage.
+
+Oats - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed maturity, reduced yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Band placement of phosphorus fertilizer.
+
+Oats - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak straw, lodging, poor grain quality.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 30-40 kg/ha at sowing.
+- Foliar spray of 1% KCl at tillering stage.
+- Use potassium sulfate 25 kg/ha.
+
+Oats - Zinc Deficiency
+Symptoms: Chlorotic streaks on leaves, stunted growth, delayed maturity, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 25-30 DAS.
+- Seed treatment with zinc solution.
+
+Oats - Manganese Deficiency
+Symptoms: Interveinal chlorosis on young leaves, gray speck, reduced growth, low yield.
+Cause: Manganese deficiency.
+Solutions:
+- Foliar spray of 0.5% manganese sulfate.
+- Apply MnSO4 10 kg/ha as basal application.
+- Soil acidification if pH is high.
+
+=== CROP 25: CARROT ===
+
+Carrot - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin roots, hairy roots, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 60-80 kg/ha in split doses (30% at sowing, 35% at 30 DAS, 35% at 45 DAS).
+- Side dressing with 20 kg N/ha at root development stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Carrot - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, short roots, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Band placement near seed row.
+
+Carrot - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, poor root color, cracked roots, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at root development stage.
+- Use potassium sulfate 50 kg/ha.
+
+Carrot - Boron Deficiency
+Symptoms: Cracked roots, hollow roots, brown spots in roots, bitter taste, poor quality.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 8-10 kg/ha as basal application.
+- Foliar spray of 0.2% borax at root development stage.
+- Soil application of solubor 4 kg/ha.
+
+Carrot - Calcium Deficiency
+Symptoms: Tip burn on leaves, cracked roots, poor root quality, reduced storage life.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at sowing.
+- Foliar spray of 0.5% calcium chloride.
+- Maintain consistent soil moisture.
+
+=== CROP 26: RADISH ===
+
+Radish - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin roots, pungent taste, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 50-60 kg/ha in split doses (40% at sowing, 60% at 15 DAS).
+- Side dressing with 15 kg N/ha at root development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Radish - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, short roots, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 60-80 kg/ha as basal dose.
+- Use SSP 250 kg/ha at sowing.
+- Band placement near seed row.
+
+Radish - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, poor root color, cracked roots, pungent taste.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 40-50 kg/ha at sowing.
+- Foliar spray of 1% KCl at root development stage.
+- Use potassium sulfate 35 kg/ha.
+
+Radish - Boron Deficiency
+Symptoms: Cracked roots, hollow roots, brown heart, bitter taste, poor quality.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 6-8 kg/ha as basal application.
+- Foliar spray of 0.2% borax at root development.
+- Soil application of solubor 3-4 kg/ha.
+
+Radish - Calcium Deficiency
+Symptoms: Tip burn on leaves, cracked roots, poor root quality, reduced crispness.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 100-150 kg/ha at sowing.
+- Foliar spray of 0.5% calcium chloride.
+- Maintain consistent soil moisture.
+
+=== CROP 27: BEETROOT ===
+
+Beetroot - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small roots, poor color, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at sowing, 35% at 30 DAS, 35% at 45 DAS).
+- Side dressing with 25 kg N/ha at root development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Beetroot - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, small roots, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Band placement near seed row.
+
+Beetroot - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, poor root color, zoning in roots, reduced sugar content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at root development stage.
+- Use potassium sulfate 50 kg/ha.
+
+Beetroot - Boron Deficiency
+Symptoms: Heart rot, black spots in roots, cracked roots, poor quality, reduced storage life.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10 kg/ha as basal application.
+- Foliar spray of 0.2% borax at root development stage.
+- Soil application of solubor 5 kg/ha.
+
+Beetroot - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, poor root color, reduced sugar content.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300 kg/ha.
+
+=== CROP 28: CUCUMBER ===
+
+Cucumber - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin vines, small fruits, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).
+- Side dressing with 25 kg N/ha at vine development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Cucumber - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, small fruits.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at planting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Cucumber - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit quality, bitter fruits, reduced yield.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium nitrate 5 kg/ha as foliar spray.
+
+Cucumber - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300 kg/ha.
+
+Cucumber - Calcium Deficiency
+Symptoms: Blossom end rot on fruits, tip burn on young leaves, fruit cracking, poor quality.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture.

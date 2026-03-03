@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice4Farmers - AI Krishi Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://code.responsivevoice.org/responsivevoice.js?key=jQZ2zSb7"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Panel - Controls -->
+    <div class="left-panel">
+      <div class="logo-section">
+        <div class="logo-icon">🌾</div>
+        <h1>Voice4Farmers</h1>
+        <p class="tagline">AI-Powered Krishi Assistant</p>
+      </div>
+
+      <div class="language-selection" id="languageSelection">
+        <h3>Select Your Language</h3>
+        <div class="language-buttons">
+          <button class="lang-btn" data-lang="ta" data-code="ta-IN">
+            <span class="lang-icon">🇮🇳</span>
+            <span class="lang-name">தமிழ்</span>
+            <span class="lang-sub">Tamil</span>
+          </button>
+          <button class="lang-btn" data-lang="hi" data-code="hi-IN">
+            <span class="lang-icon">🇮🇳</span>
+            <span class="lang-name">हिंदी</span>
+            <span class="lang-sub">Hindi</span>
+          </button>
+          <button class="lang-btn" data-lang="en" data-code="en-IN">
+            <span class="lang-icon">🇬🇧</span>
+            <span class="lang-name">English</span>
+            <span class="lang-sub">English</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="call-controls" id="callControls" style="display: none;">
+        <div class="status-indicator">
+          <div class="pulse-ring"></div>
+          <div class="pulse-dot"></div>
+          <span id="statusText">Listening...</span>
+        </div>
+        
+        <button class="end-call-btn" id="endCallBtn">
+          <span class="btn-icon">📞</span>
+          <span>End Call</span>
+        </button>
+
+        <div class="selected-lang" id="selectedLang"></div>
+      </div>
+
+      <div class="info-section">
+        <h4>💡 How to Use</h4>
+        <ul>
+          <li>Select your preferred language</li>
+          <li>Speak your farming question</li>
+          <li>Get instant AI-powered answers</li>
+          <li>Continue asking until you're done</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Panel - Conversation -->
+    <div class="right-panel">
+      <div class="chat-header">
+        <h2>Conversation</h2>
+        <div class="session-info" id="sessionInfo">Session Active</div>
+      </div>
+
+      <div class="chat-container" id="chatContainer">
+        <div class="welcome-message">
+          <div class="welcome-icon">🌾</div>
+          <h3>Welcome to Voice4Farmers!</h3>
+          <p>Select your language to start asking questions about crop deficiencies, fertilizers, and farming solutions.</p>
+        </div>
+      </div>
+
+      <div class="input-area hidden" id="inputArea">
+        <button class="mic-button" id="micButton">
+          <div class="mic-icon">🎤</div>
+          <span class="mic-text">Press to Speak</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

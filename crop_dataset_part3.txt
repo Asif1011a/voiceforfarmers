@@ -1,0 +1,209 @@
+=== CROP 11: GROUNDNUT (PEANUT) ===
+
+Groundnut - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced nodulation, poor pod development.
+Cause: Nitrogen deficiency or poor nodulation.
+Solutions:
+- Seed inoculation with Rhizobium culture.
+- Apply urea 25 kg/ha as starter dose.
+- Foliar spray of 2% urea at pegging stage if needed.
+
+Groundnut - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed maturity, low pod yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350-400 kg/ha at sowing.
+- Band placement near seed zone for better uptake.
+
+Groundnut - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak plants, poor pod filling, low oil content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 50-60 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering and pegging stages.
+- Use potassium sulfate 40 kg/ha.
+
+Groundnut - Calcium Deficiency
+Symptoms: Empty pods (pops), poor kernel development, reduced pod quality, low germination.
+Cause: Calcium deficiency in pod zone.
+Solutions:
+- Apply gypsum 400-500 kg/ha at pegging stage.
+- Band application of gypsum in furrows.
+- Foliar spray of 0.5% calcium chloride at flowering.
+
+Groundnut - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 400-500 kg/ha (provides both Ca and S).
+- Use ammonium sulfate 100 kg/ha.
+- Apply elemental sulfur 25 kg/ha.
+
+=== CROP 12: MUSTARD ===
+
+Mustard - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced branching, small siliquae, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (50% basal, 50% at flowering).
+- Top dressing with 30 kg N/ha at branching stage.
+- Foliar spray of 2% urea at flowering.
+
+Mustard - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, low seed yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Band placement of phosphorus fertilizer.
+
+Mustard - Potassium Deficiency
+Symptoms: Yellowing and scorching of leaf margins, weak stems, poor seed filling, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 40-50 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering and siliqua formation.
+- Use potassium sulfate 35 kg/ha.
+
+Mustard - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.
+Cause: Sulfur deficiency (critical for oilseeds).
+Solutions:
+- Apply gypsum 200-250 kg/ha at sowing.
+- Use ammonium sulfate instead of urea.
+- Apply elemental sulfur 30-40 kg/ha.
+
+Mustard - Boron Deficiency
+Symptoms: Flower drop, poor seed set, hollow stems, cracked stems, reduced yield.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10-12 kg/ha as basal application.
+- Foliar spray of 0.2% borax at flowering stage.
+- Soil application of solubor 5 kg/ha.
+
+=== CROP 13: SUNFLOWER ===
+
+Sunflower - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small heads, reduced seed yield, low oil content.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (50% basal, 50% at head initiation).
+- Side dressing with 40 kg N/ha at bud formation.
+- Foliar spray of 2% urea at vegetative stage.
+
+Sunflower - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, small heads.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 125-150 kg/ha as basal dose.
+- Use SSP 400 kg/ha at sowing.
+- Band placement near seed zone.
+
+Sunflower - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak stems, poor seed filling, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and seed filling stages.
+- Use potassium sulfate 50 kg/ha.
+
+Sunflower - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, reduced oil content, small heads.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 250-300 kg/ha at sowing.
+- Use ammonium sulfate 100 kg/ha.
+- Apply elemental sulfur 30 kg/ha.
+
+Sunflower - Boron Deficiency
+Symptoms: Hollow stems, cracked stems, poor seed set, deformed heads, reduced yield.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10-15 kg/ha as basal application.
+- Foliar spray of 0.2% borax at bud formation and flowering.
+- Soil application of solubor 5-7 kg/ha.
+
+=== CROP 14: BANANA ===
+
+Banana - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin pseudostem, small bunches, delayed maturity.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 200-250 kg/ha in split doses (monthly applications).
+- Side dressing with 50 kg N/ha at shooting stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Banana - Phosphorus Deficiency
+Symptoms: Dark green leaves with purple margins, poor root development, delayed flowering, small fruits.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 150-200 kg/ha in split doses.
+- Use SSP 500 kg/ha at planting.
+- Band placement around plant base.
+
+Banana - Potassium Deficiency
+Symptoms: Orange-yellow discoloration on leaf margins, premature leaf death, small fruits, poor quality.
+Cause: Potassium deficiency (critical for banana).
+Solutions:
+- Apply MOP 300-400 kg/ha in split doses (monthly).
+- Foliar spray of 1% KCl at shooting and fruit development.
+- Use potassium sulfate 200 kg/ha.
+
+Banana - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, purple coloration, premature leaf senescence.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 50-60 kg/ha.
+- Foliar spray of 2% MgSO4 solution monthly.
+- Use dolomitic limestone 600 kg/ha.
+
+Banana - Zinc Deficiency
+Symptoms: Narrow leaves, chlorotic streaks, stunted growth, small bunches, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 30-40 kg/ha in split doses.
+- Foliar spray of 0.5% ZnSO4 at 3, 5, and 7 months after planting.
+- Soil application around plant base.
+
+=== CROP 15: MANGO ===
+
+Mango - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced flowering, small fruits, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 1-1.5 kg per tree in split doses (Feb-March and June-July).
+- Foliar spray of 1% urea after fruit set.
+- Apply organic manures 25-30 kg per tree annually.
+
+Mango - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, fruit drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 1-1.5 kg per tree at flowering.
+- Use SSP 3-4 kg per tree annually.
+- Apply rock phosphate 2 kg per tree.
+
+Mango - Potassium Deficiency
+Symptoms: Yellowing and scorching of leaf margins, fruit drop, poor fruit quality, low sugar content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 1-1.5 kg per tree in split doses.
+- Foliar spray of 1% KCl at fruit development stage.
+- Use potassium sulfate 1 kg per tree.
+
+Mango - Zinc Deficiency
+Symptoms: Small leaves, rosetting, interveinal chlorosis, little leaf disease, reduced fruiting.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 200-300g per tree annually.
+- Foliar spray of 0.5% ZnSO4 at flowering and fruit set.
+- Trunk injection of zinc solution in severe cases.
+
+Mango - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, white or yellow leaves with green veins, reduced growth.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 50-100g per tree.
+- Soil acidification with sulfur 500g per tree.

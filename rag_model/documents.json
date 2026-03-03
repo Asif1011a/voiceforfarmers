@@ -1,0 +1,3002 @@
+[
+  {
+    "title": "Paddy (Rice) - Nitrogen Deficiency",
+    "crop": "Paddy (Rice)",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Plants become stunted and yellow in appearance first on lower leaves. In severe cases, leaves turn brown and die.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea as per LCC-based N management (e.g., 40 kg N/ha at tillering when LCC <4).",
+      "Foliar spray of 1% urea if symptoms appear 15 DAT.",
+      "Basal N enhancement by 50% for aged seedlings."
+    ]
+  },
+  {
+    "title": "Paddy (Rice) - Phosphorus Deficiency",
+    "crop": "Paddy (Rice)",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple coloration on leaves, stunted growth, delayed maturity, reduced tillering.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply Single Super Phosphate (SSP) at 60-80 kg/ha as basal dose.",
+      "Use DAP (Diammonium Phosphate) 50 kg/ha at planting.",
+      "Foliar spray of 2% DAP solution at tillering stage."
+    ]
+  },
+  {
+    "title": "Paddy (Rice) - Potassium Deficiency",
+    "crop": "Paddy (Rice)",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Brown scorching and curling of leaf tips, yellowing between veins, weak stems prone to lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply Muriate of Potash (MOP) 40-50 kg/ha at panicle initiation.",
+      "Split application: 50% basal and 50% at maximum tillering.",
+      "Foliar spray of 1% KCl solution."
+    ]
+  },
+  {
+    "title": "Paddy (Rice) - Zinc Deficiency",
+    "crop": "Paddy (Rice)",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Brown blotches on upper leaves, stunted growth, delayed maturity, reduced grain yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply Zinc Sulphate 25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 solution at 30 and 45 DAT.",
+      "Seed treatment with 2% ZnSO4 solution for 12 hours."
+    ]
+  },
+  {
+    "title": "Paddy (Rice) - Iron Deficiency",
+    "crop": "Paddy (Rice)",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, leaves turn white or yellow while veins remain green.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% Ferrous Sulphate solution.",
+      "Apply FeSO4 10 kg/ha mixed with organic matter.",
+      "Acidify soil with sulfur application 200 kg/ha."
+    ]
+  },
+  {
+    "title": "Wheat - Nitrogen Deficiency",
+    "crop": "Wheat",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow-green leaves, reduced tillering, stunted plant growth, lower grain protein content.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 120-150 kg/ha in split doses (50% basal, 25% at CRI, 25% at flowering).",
+      "Top dressing with 40 kg N/ha at crown root initiation stage.",
+      "Foliar spray of 2% urea at boot stage."
+    ]
+  },
+  {
+    "title": "Wheat - Phosphorus Deficiency",
+    "crop": "Wheat",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or bluish-green leaves, purple tinge on older leaves, poor root development, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 375 kg/ha at sowing time.",
+      "Band placement of phosphorus near seed zone."
+    ]
+  },
+  {
+    "title": "Wheat - Potassium Deficiency",
+    "crop": "Wheat",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and scorching of leaf margins, weak straw, increased lodging, shriveled grains.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 40-60 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at tillering and flowering stages.",
+      "Use potassium-enriched organic manures."
+    ]
+  },
+  {
+    "title": "Wheat - Zinc Deficiency",
+    "crop": "Wheat",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic streaks on leaves, bronzing of leaves, reduced plant height, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 + 0.25% lime at 30-35 DAS.",
+      "Seed treatment with 5g ZnSO4 per kg seed."
+    ]
+  },
+  {
+    "title": "Wheat - Sulfur Deficiency",
+    "crop": "Wheat",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, thin stems, reduced grain yield.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at sowing.",
+      "Use ammonium sulfate instead of urea.",
+      "Apply elemental sulfur 20-30 kg/ha."
+    ]
+  },
+  {
+    "title": "Maize - Nitrogen Deficiency",
+    "crop": "Maize",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "V-shaped yellowing starting from leaf tip, older leaves turn yellow first, stunted growth.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 150-200 kg/ha in split doses (1/3 basal, 1/3 at knee-high, 1/3 at tasseling).",
+      "Side dressing with 60 kg N/ha at 6-leaf stage.",
+      "Foliar spray of 2% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Maize - Phosphorus Deficiency",
+    "crop": "Maize",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Purple or reddish coloration on leaves and stems, poor root development, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 150 kg/ha as basal dose.",
+      "Band placement of SSP 400 kg/ha near seed row.",
+      "Foliar spray of 2% DAP at 4-6 leaf stage."
+    ]
+  },
+  {
+    "title": "Maize - Potassium Deficiency",
+    "crop": "Maize",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and necrosis of leaf margins, weak stalks, poor ear development, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha at planting.",
+      "Split application: 50% basal and 50% at knee-high stage.",
+      "Foliar spray of 1% KCl at tasseling."
+    ]
+  },
+  {
+    "title": "Maize - Zinc Deficiency",
+    "crop": "Maize",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "White or yellow bands on either side of midrib, stunted growth, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25-30 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 and 45 DAS.",
+      "Seed treatment with chelated zinc."
+    ]
+  },
+  {
+    "title": "Maize - Magnesium Deficiency",
+    "crop": "Maize",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, purple or red coloration, premature leaf death.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate (Epsom salt) 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 500 kg/ha."
+    ]
+  },
+  {
+    "title": "Cotton - Nitrogen Deficiency",
+    "crop": "Cotton",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale green to yellow leaves, reduced plant height, premature boll shedding, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 150-180 kg/ha in split doses (25% basal, 50% at square formation, 25% at flowering).",
+      "Side dressing with 40 kg N/ha at peak square stage.",
+      "Foliar spray of 2% urea at boll development."
+    ]
+  },
+  {
+    "title": "Cotton - Phosphorus Deficiency",
+    "crop": "Cotton",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green leaves with purple tinge, delayed maturity, poor boll development, reduced lint quality.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 125-150 kg/ha as basal dose.",
+      "Use SSP 400 kg/ha at planting.",
+      "Foliar spray of 2% DAP at square formation."
+    ]
+  },
+  {
+    "title": "Cotton - Potassium Deficiency",
+    "crop": "Cotton",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, premature boll opening, poor fiber quality, increased pest attack.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses (50% basal, 50% at flowering).",
+      "Foliar spray of 1% KCl at square and boll formation stages.",
+      "Use potassium nitrate 10 kg/ha as foliar spray."
+    ]
+  },
+  {
+    "title": "Cotton - Zinc Deficiency",
+    "crop": "Cotton",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves with interveinal chlorosis, shortened internodes, rosetting, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30, 45, and 60 DAS.",
+      "Seed treatment with 5g ZnSO4 per kg seed."
+    ]
+  },
+  {
+    "title": "Cotton - Boron Deficiency",
+    "crop": "Cotton",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Thickened and brittle leaves, shedding of squares and bolls, hollow stems, poor fiber development.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10-15 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at square formation and flowering.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Sugarcane - Nitrogen Deficiency",
+    "crop": "Sugarcane",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Yellowing of older leaves, thin stalks, reduced tillering, low sugar content.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 300-350 kg/ha in split doses (1/3 at planting, 1/3 at 45 DAP, 1/3 at 90 DAP).",
+      "Top dressing with 60 kg N/ha at tillering stage.",
+      "Foliar spray of 2% urea at grand growth phase."
+    ]
+  },
+  {
+    "title": "Sugarcane - Phosphorus Deficiency",
+    "crop": "Sugarcane",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced tillering, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply SSP 500-600 kg/ha as basal dose.",
+      "Use DAP 200 kg/ha at planting.",
+      "Band placement of phosphorus in furrows."
+    ]
+  },
+  {
+    "title": "Sugarcane - Potassium Deficiency",
+    "crop": "Sugarcane",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellow or brown leaf margins, weak stalks, increased lodging, reduced sugar recovery.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 100-120 kg/ha in split doses (50% at planting, 50% at 90 DAP).",
+      "Foliar spray of 1% KCl at tillering and grand growth stages.",
+      "Use potassium-enriched press mud."
+    ]
+  },
+  {
+    "title": "Sugarcane - Iron Deficiency",
+    "crop": "Sugarcane",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, white or yellow leaves with green veins.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 10 kg/ha.",
+      "Soil acidification with sulfur 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Sugarcane - Zinc Deficiency",
+    "crop": "Sugarcane",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "White bands on leaves, stunted growth, reduced internode length, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 30-40 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 60 and 90 DAP.",
+      "Sett treatment with 2% ZnSO4 solution."
+    ]
+  },
+  {
+    "title": "Tomato - Nitrogen Deficiency",
+    "crop": "Tomato",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin stems, small fruits, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 30 kg N/ha at fruit set.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Tomato - Phosphorus Deficiency",
+    "crop": "Tomato",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Purple or dark green leaves, poor root development, delayed flowering, small fruits.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Tomato - Potassium Deficiency",
+    "crop": "Tomato",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, uneven fruit ripening, poor fruit quality, blossom end rot.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium nitrate 5 kg/ha as foliar spray."
+    ]
+  },
+  {
+    "title": "Tomato - Calcium Deficiency",
+    "crop": "Tomato",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Blossom end rot (dark sunken spots on fruit bottom), tip burn on young leaves, poor fruit quality.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture to improve calcium uptake."
+    ]
+  },
+  {
+    "title": "Tomato - Magnesium Deficiency",
+    "crop": "Tomato",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, upward curling of leaves, reduced fruit size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 30-40 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400 kg/ha."
+    ]
+  },
+  {
+    "title": "Potato - Nitrogen Deficiency",
+    "crop": "Potato",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Light green to yellow leaves, stunted growth, small tubers, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 120-150 kg/ha in split doses (50% at planting, 50% at earthing up).",
+      "Side dressing with 40 kg N/ha at tuber initiation.",
+      "Foliar spray of 2% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Potato - Phosphorus Deficiency",
+    "crop": "Potato",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green leaves with purple tinge, poor root development, delayed maturity, small tubers.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 150-175 kg/ha as basal dose.",
+      "Use SSP 450 kg/ha at planting.",
+      "Band placement near seed tubers."
+    ]
+  },
+  {
+    "title": "Potato - Potassium Deficiency",
+    "crop": "Potato",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Bronzing of leaves, scorching of leaf margins, poor tuber quality, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 100-120 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at tuber bulking stage.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Potato - Magnesium Deficiency",
+    "crop": "Potato",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced tuber size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 40-50 kg/ha.",
+      "Foliar spray of 2% MgSO4 at tuber initiation.",
+      "Use dolomitic limestone 500 kg/ha."
+    ]
+  },
+  {
+    "title": "Potato - Boron Deficiency",
+    "crop": "Potato",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Cracked tubers, internal brown spots, hollow heart, poor tuber quality.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10-12 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at tuber initiation.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Onion - Nitrogen Deficiency",
+    "crop": "Onion",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow-green leaves, stunted growth, thin necks, small bulbs.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at 30 DAT, 35% at 45 DAT).",
+      "Side dressing with 30 kg N/ha at bulb initiation.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Onion - Phosphorus Deficiency",
+    "crop": "Onion",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green leaves with purple tips, poor root development, delayed bulb formation.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at 30 DAT."
+    ]
+  },
+  {
+    "title": "Onion - Potassium Deficiency",
+    "crop": "Onion",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf tips, weak plants, poor bulb quality, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at bulb development stage.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Onion - Sulfur Deficiency",
+    "crop": "Onion",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Pale green to yellow leaves, reduced pungency, poor bulb quality, thin scales.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 200 kg/ha at planting.",
+      "Use ammonium sulfate instead of urea.",
+      "Apply elemental sulfur 25-30 kg/ha."
+    ]
+  },
+  {
+    "title": "Onion - Zinc Deficiency",
+    "crop": "Onion",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Twisted and distorted leaves, stunted growth, delayed maturity, small bulbs.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 and 45 DAT.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Chickpea - Nitrogen Deficiency",
+    "crop": "Chickpea",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced nodulation, low pod formation.",
+    "cause": "Nitrogen deficiency or poor nodulation.",
+    "solutions": [
+      "Apply urea 20-25 kg/ha as starter dose.",
+      "Seed inoculation with Rhizobium culture.",
+      "Foliar spray of 2% urea at flowering if needed."
+    ]
+  },
+  {
+    "title": "Chickpea - Phosphorus Deficiency",
+    "crop": "Chickpea",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, low yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350-400 kg/ha at sowing.",
+      "Band placement of phosphorus near seed zone."
+    ]
+  },
+  {
+    "title": "Chickpea - Potassium Deficiency",
+    "crop": "Chickpea",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak stems, poor pod filling, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 40-50 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering and pod formation.",
+      "Use potassium-enriched organic manures."
+    ]
+  },
+  {
+    "title": "Chickpea - Zinc Deficiency",
+    "crop": "Chickpea",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic leaves, stunted growth, reduced pod formation, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30-35 DAS.",
+      "Seed treatment with 5g ZnSO4 per kg seed."
+    ]
+  },
+  {
+    "title": "Chickpea - Boron Deficiency",
+    "crop": "Chickpea",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Flower drop, poor pod set, hollow stems, reduced seed formation.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at flowering stage.",
+      "Soil application of solubor 4-5 kg/ha."
+    ]
+  },
+  {
+    "title": "Soybean - Nitrogen Deficiency",
+    "crop": "Soybean",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves starting from lower leaves, stunted growth, reduced nodulation, low yield.",
+    "cause": "Nitrogen deficiency or poor nodulation.",
+    "solutions": [
+      "Seed inoculation with Bradyrhizobium culture.",
+      "Apply urea 20 kg/ha as starter dose if nodulation is poor.",
+      "Foliar spray of 2% urea at pod filling stage."
+    ]
+  },
+  {
+    "title": "Soybean - Phosphorus Deficiency",
+    "crop": "Soybean",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green leaves with purple tinge, poor root development, delayed maturity, low pod formation.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 125-150 kg/ha as basal dose.",
+      "Use SSP 400 kg/ha at sowing.",
+      "Band placement of phosphorus fertilizer."
+    ]
+  },
+  {
+    "title": "Soybean - Potassium Deficiency",
+    "crop": "Soybean",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and necrosis of leaf margins, weak stems, poor pod filling, shriveled seeds.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 50-60 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering and pod development.",
+      "Use potassium sulfate 40 kg/ha."
+    ]
+  },
+  {
+    "title": "Soybean - Sulfur Deficiency",
+    "crop": "Soybean",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, reduced nodulation, low protein content.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at sowing.",
+      "Use ammonium sulfate 100 kg/ha.",
+      "Apply elemental sulfur 20-25 kg/ha."
+    ]
+  },
+  {
+    "title": "Soybean - Manganese Deficiency",
+    "crop": "Soybean",
+    "deficiency": "Manganese Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, brown spots on leaves, reduced yield.",
+    "cause": "Manganese deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% manganese sulfate.",
+      "Apply MnSO4 10-15 kg/ha as basal application.",
+      "Soil acidification with sulfur application."
+    ]
+  },
+  {
+    "title": "Groundnut - Nitrogen Deficiency",
+    "crop": "Groundnut",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced nodulation, poor pod development.",
+    "cause": "Nitrogen deficiency or poor nodulation.",
+    "solutions": [
+      "Seed inoculation with Rhizobium culture.",
+      "Apply urea 25 kg/ha as starter dose.",
+      "Foliar spray of 2% urea at pegging stage if needed."
+    ]
+  },
+  {
+    "title": "Groundnut - Phosphorus Deficiency",
+    "crop": "Groundnut",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed maturity, low pod yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350-400 kg/ha at sowing.",
+      "Band placement near seed zone for better uptake."
+    ]
+  },
+  {
+    "title": "Groundnut - Potassium Deficiency",
+    "crop": "Groundnut",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak plants, poor pod filling, low oil content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 50-60 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering and pegging stages.",
+      "Use potassium sulfate 40 kg/ha."
+    ]
+  },
+  {
+    "title": "Groundnut - Calcium Deficiency",
+    "crop": "Groundnut",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Empty pods (pops), poor kernel development, reduced pod quality, low germination.",
+    "cause": "Calcium deficiency in pod zone.",
+    "solutions": [
+      "Apply gypsum 400-500 kg/ha at pegging stage.",
+      "Band application of gypsum in furrows.",
+      "Foliar spray of 0.5% calcium chloride at flowering."
+    ]
+  },
+  {
+    "title": "Groundnut - Sulfur Deficiency",
+    "crop": "Groundnut",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 400-500 kg/ha (provides both Ca and S).",
+      "Use ammonium sulfate 100 kg/ha.",
+      "Apply elemental sulfur 25 kg/ha."
+    ]
+  },
+  {
+    "title": "Mustard - Nitrogen Deficiency",
+    "crop": "Mustard",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced branching, small siliquae, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (50% basal, 50% at flowering).",
+      "Top dressing with 30 kg N/ha at branching stage.",
+      "Foliar spray of 2% urea at flowering."
+    ]
+  },
+  {
+    "title": "Mustard - Phosphorus Deficiency",
+    "crop": "Mustard",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, low seed yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Band placement of phosphorus fertilizer."
+    ]
+  },
+  {
+    "title": "Mustard - Potassium Deficiency",
+    "crop": "Mustard",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and scorching of leaf margins, weak stems, poor seed filling, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 40-50 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering and siliqua formation.",
+      "Use potassium sulfate 35 kg/ha."
+    ]
+  },
+  {
+    "title": "Mustard - Sulfur Deficiency",
+    "crop": "Mustard",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.",
+    "cause": "Sulfur deficiency (critical for oilseeds).",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at sowing.",
+      "Use ammonium sulfate instead of urea.",
+      "Apply elemental sulfur 30-40 kg/ha."
+    ]
+  },
+  {
+    "title": "Mustard - Boron Deficiency",
+    "crop": "Mustard",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Flower drop, poor seed set, hollow stems, cracked stems, reduced yield.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10-12 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at flowering stage.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Sunflower - Nitrogen Deficiency",
+    "crop": "Sunflower",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small heads, reduced seed yield, low oil content.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (50% basal, 50% at head initiation).",
+      "Side dressing with 40 kg N/ha at bud formation.",
+      "Foliar spray of 2% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Sunflower - Phosphorus Deficiency",
+    "crop": "Sunflower",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, small heads.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 125-150 kg/ha as basal dose.",
+      "Use SSP 400 kg/ha at sowing.",
+      "Band placement near seed zone."
+    ]
+  },
+  {
+    "title": "Sunflower - Potassium Deficiency",
+    "crop": "Sunflower",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak stems, poor seed filling, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and seed filling stages.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Sunflower - Sulfur Deficiency",
+    "crop": "Sunflower",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, reduced oil content, small heads.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 250-300 kg/ha at sowing.",
+      "Use ammonium sulfate 100 kg/ha.",
+      "Apply elemental sulfur 30 kg/ha."
+    ]
+  },
+  {
+    "title": "Sunflower - Boron Deficiency",
+    "crop": "Sunflower",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Hollow stems, cracked stems, poor seed set, deformed heads, reduced yield.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10-15 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at bud formation and flowering.",
+      "Soil application of solubor 5-7 kg/ha."
+    ]
+  },
+  {
+    "title": "Banana - Nitrogen Deficiency",
+    "crop": "Banana",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin pseudostem, small bunches, delayed maturity.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 200-250 kg/ha in split doses (monthly applications).",
+      "Side dressing with 50 kg N/ha at shooting stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Banana - Phosphorus Deficiency",
+    "crop": "Banana",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green leaves with purple margins, poor root development, delayed flowering, small fruits.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 150-200 kg/ha in split doses.",
+      "Use SSP 500 kg/ha at planting.",
+      "Band placement around plant base."
+    ]
+  },
+  {
+    "title": "Banana - Potassium Deficiency",
+    "crop": "Banana",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Orange-yellow discoloration on leaf margins, premature leaf death, small fruits, poor quality.",
+    "cause": "Potassium deficiency (critical for banana).",
+    "solutions": [
+      "Apply MOP 300-400 kg/ha in split doses (monthly).",
+      "Foliar spray of 1% KCl at shooting and fruit development.",
+      "Use potassium sulfate 200 kg/ha."
+    ]
+  },
+  {
+    "title": "Banana - Magnesium Deficiency",
+    "crop": "Banana",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, purple coloration, premature leaf senescence.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 50-60 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution monthly.",
+      "Use dolomitic limestone 600 kg/ha."
+    ]
+  },
+  {
+    "title": "Banana - Zinc Deficiency",
+    "crop": "Banana",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Narrow leaves, chlorotic streaks, stunted growth, small bunches, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 30-40 kg/ha in split doses.",
+      "Foliar spray of 0.5% ZnSO4 at 3, 5, and 7 months after planting.",
+      "Soil application around plant base."
+    ]
+  },
+  {
+    "title": "Mango - Nitrogen Deficiency",
+    "crop": "Mango",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced flowering, small fruits, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 1-1.5 kg per tree in split doses (Feb-March and June-July).",
+      "Foliar spray of 1% urea after fruit set.",
+      "Apply organic manures 25-30 kg per tree annually."
+    ]
+  },
+  {
+    "title": "Mango - Phosphorus Deficiency",
+    "crop": "Mango",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, fruit drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 1-1.5 kg per tree at flowering.",
+      "Use SSP 3-4 kg per tree annually.",
+      "Apply rock phosphate 2 kg per tree."
+    ]
+  },
+  {
+    "title": "Mango - Potassium Deficiency",
+    "crop": "Mango",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and scorching of leaf margins, fruit drop, poor fruit quality, low sugar content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 1-1.5 kg per tree in split doses.",
+      "Foliar spray of 1% KCl at fruit development stage.",
+      "Use potassium sulfate 1 kg per tree."
+    ]
+  },
+  {
+    "title": "Mango - Zinc Deficiency",
+    "crop": "Mango",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, rosetting, interveinal chlorosis, little leaf disease, reduced fruiting.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 200-300g per tree annually.",
+      "Foliar spray of 0.5% ZnSO4 at flowering and fruit set.",
+      "Trunk injection of zinc solution in severe cases."
+    ]
+  },
+  {
+    "title": "Mango - Iron Deficiency",
+    "crop": "Mango",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, white or yellow leaves with green veins, reduced growth.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 50-100g per tree.",
+      "Soil acidification with sulfur 500g per tree."
+    ]
+  },
+  {
+    "title": "Chilli - Nitrogen Deficiency",
+    "crop": "Chilli",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced branching, small fruits, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 30 kg N/ha at fruit set.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Chilli - Phosphorus Deficiency",
+    "crop": "Chilli",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, fruit drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Chilli - Potassium Deficiency",
+    "crop": "Chilli",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit color, reduced pungency, blossom end rot.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium nitrate 5 kg/ha as foliar spray."
+    ]
+  },
+  {
+    "title": "Chilli - Calcium Deficiency",
+    "crop": "Chilli",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Blossom end rot on fruits, tip burn on young leaves, fruit cracking, poor fruit quality.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Chilli - Magnesium Deficiency",
+    "crop": "Chilli",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, upward curling of leaves, premature leaf drop.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 30-40 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400 kg/ha."
+    ]
+  },
+  {
+    "title": "Brinjal - Nitrogen Deficiency",
+    "crop": "Brinjal",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin stems, small fruits, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 30 kg N/ha at fruit set.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Brinjal - Phosphorus Deficiency",
+    "crop": "Brinjal",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, small fruits.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Brinjal - Potassium Deficiency",
+    "crop": "Brinjal",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit quality, uneven fruit color.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Brinjal - Magnesium Deficiency",
+    "crop": "Brinjal",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 30-40 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400 kg/ha."
+    ]
+  },
+  {
+    "title": "Brinjal - Boron Deficiency",
+    "crop": "Brinjal",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Flower drop, poor fruit set, fruit cracking, corky tissue in fruits, reduced yield.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at flowering stage.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Cabbage - Nitrogen Deficiency",
+    "crop": "Cabbage",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small heads, loose heads, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 120-150 kg/ha in split doses (30% at transplanting, 35% at 30 DAT, 35% at head formation).",
+      "Side dressing with 40 kg N/ha at head initiation.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Cabbage - Phosphorus Deficiency",
+    "crop": "Cabbage",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed head formation, small heads.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at 30 DAT."
+    ]
+  },
+  {
+    "title": "Cabbage - Potassium Deficiency",
+    "crop": "Cabbage",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, loose heads, poor head quality, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at head formation stage.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Cabbage - Calcium Deficiency",
+    "crop": "Cabbage",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Tip burn on inner leaves, brown spots on leaves, poor head quality, internal browning.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at head formation.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Cabbage - Boron Deficiency",
+    "crop": "Cabbage",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Hollow stems, brown heart (internal browning), cracked stems, poor head quality.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10-12 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at head formation stage.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Cauliflower - Nitrogen Deficiency",
+    "crop": "Cauliflower",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small curds, loose curds, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 120-150 kg/ha in split doses (30% at transplanting, 35% at 30 DAT, 35% at curd initiation).",
+      "Side dressing with 40 kg N/ha at curd formation.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Cauliflower - Phosphorus Deficiency",
+    "crop": "Cauliflower",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed curd formation, small curds.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at 30 DAT."
+    ]
+  },
+  {
+    "title": "Cauliflower - Potassium Deficiency",
+    "crop": "Cauliflower",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, loose curds, poor curd quality, discoloration.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at curd formation stage.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Cauliflower - Boron Deficiency",
+    "crop": "Cauliflower",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Hollow stems, brown curds, bitter taste, poor curd quality, reduced marketability.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10-12 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at curd initiation stage.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Cauliflower - Molybdenum Deficiency",
+    "crop": "Cauliflower",
+    "deficiency": "Molybdenum Deficiency",
+    "symptoms": "Whiptail (narrow, strap-like leaves), poor curd formation, stunted growth.",
+    "cause": "Molybdenum deficiency, common in acidic soils.",
+    "solutions": [
+      "Foliar spray of 0.1% sodium molybdate.",
+      "Apply ammonium molybdate 1-2 kg/ha.",
+      "Lime application to raise soil pH to 6.5-7.0."
+    ]
+  },
+  {
+    "title": "Grapes - Nitrogen Deficiency",
+    "crop": "Grapes",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced vine vigor, small berries, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 200-250g per vine in split doses (Feb-March and May-June).",
+      "Foliar spray of 1% urea after fruit set.",
+      "Apply organic manures 15-20 kg per vine annually."
+    ]
+  },
+  {
+    "title": "Grapes - Phosphorus Deficiency",
+    "crop": "Grapes",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, poor fruit set.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 200-250g per vine at flowering.",
+      "Use SSP 600-800g per vine annually.",
+      "Apply rock phosphate 500g per vine."
+    ]
+  },
+  {
+    "title": "Grapes - Potassium Deficiency",
+    "crop": "Grapes",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and scorching of leaf margins, poor fruit color, low sugar content, reduced quality.",
+    "cause": "Potassium deficiency (critical for fruit quality).",
+    "solutions": [
+      "Apply MOP 300-400g per vine in split doses.",
+      "Foliar spray of 1% KCl at fruit development stage.",
+      "Use potassium sulfate 250g per vine."
+    ]
+  },
+  {
+    "title": "Grapes - Zinc Deficiency",
+    "crop": "Grapes",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, short internodes, chlorotic leaves, poor fruit set, shot berries.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 100-150g per vine annually.",
+      "Foliar spray of 0.5% ZnSO4 at bud break and fruit set.",
+      "Soil application around vine base."
+    ]
+  },
+  {
+    "title": "Grapes - Iron Deficiency",
+    "crop": "Grapes",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, yellow leaves with green veins, reduced growth.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 25-50g per vine.",
+      "Soil acidification with sulfur 200g per vine."
+    ]
+  },
+  {
+    "title": "Barley - Nitrogen Deficiency",
+    "crop": "Barley",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow-green leaves, reduced tillering, stunted growth, thin stems, low grain yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (50% basal, 30% at tillering, 20% at booting).",
+      "Top dressing with 35 kg N/ha at crown root initiation.",
+      "Foliar spray of 2% urea at flag leaf stage."
+    ]
+  },
+  {
+    "title": "Barley - Phosphorus Deficiency",
+    "crop": "Barley",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed maturity, reduced grain size.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 90-100 kg/ha as basal dose.",
+      "Use SSP 350 kg/ha at sowing.",
+      "Band placement near seed zone for better uptake."
+    ]
+  },
+  {
+    "title": "Barley - Potassium Deficiency",
+    "crop": "Barley",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and scorching of leaf tips, weak straw, lodging, shriveled grains.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 35-50 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at tillering stage.",
+      "Use potassium sulfate 30 kg/ha."
+    ]
+  },
+  {
+    "title": "Barley - Zinc Deficiency",
+    "crop": "Barley",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic streaks on leaves, stunted growth, delayed maturity, reduced grain yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 25-30 DAS.",
+      "Seed treatment with 4g ZnSO4 per kg seed."
+    ]
+  },
+  {
+    "title": "Barley - Manganese Deficiency",
+    "crop": "Barley",
+    "deficiency": "Manganese Deficiency",
+    "symptoms": "Gray speck disease, interveinal chlorosis, brown spots on leaves, reduced yield.",
+    "cause": "Manganese deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% manganese sulfate.",
+      "Apply MnSO4 10-15 kg/ha as basal application.",
+      "Soil acidification with sulfur application."
+    ]
+  },
+  {
+    "title": "Millets - Nitrogen Deficiency",
+    "crop": "Millets",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin stems, small ear heads, low grain yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 60-80 kg/ha in split doses (50% basal, 50% at 30 DAS).",
+      "Side dressing with 25 kg N/ha at tillering.",
+      "Foliar spray of 2% urea at flag leaf stage."
+    ]
+  },
+  {
+    "title": "Millets - Phosphorus Deficiency",
+    "crop": "Millets",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, small ear heads.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Band placement of phosphorus fertilizer."
+    ]
+  },
+  {
+    "title": "Millets - Potassium Deficiency",
+    "crop": "Millets",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, weak stems, lodging, poor grain filling.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 30-40 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering stage.",
+      "Use potassium sulfate 25 kg/ha."
+    ]
+  },
+  {
+    "title": "Millets - Zinc Deficiency",
+    "crop": "Millets",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "White or yellow bands on leaves, stunted growth, delayed maturity, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 DAS.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Millets - Iron Deficiency",
+    "crop": "Millets",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, yellow leaves with green veins, stunted growth.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 8-10 kg/ha.",
+      "Soil acidification with sulfur 150 kg/ha."
+    ]
+  },
+  {
+    "title": "Sorghum - Nitrogen Deficiency",
+    "crop": "Sorghum",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves starting from lower leaves, stunted growth, small heads, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (50% basal, 50% at 30-35 DAS).",
+      "Side dressing with 30 kg N/ha at knee-high stage.",
+      "Foliar spray of 2% urea at flag leaf stage."
+    ]
+  },
+  {
+    "title": "Sorghum - Phosphorus Deficiency",
+    "crop": "Sorghum",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed maturity, small grains.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Sorghum - Potassium Deficiency",
+    "crop": "Sorghum",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and necrosis of leaf margins, weak stalks, lodging, poor grain quality.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 40-50 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering stage.",
+      "Use potassium sulfate 35 kg/ha."
+    ]
+  },
+  {
+    "title": "Sorghum - Zinc Deficiency",
+    "crop": "Sorghum",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "White or yellow bands on leaves, stunted growth, delayed flowering, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 and 45 DAS.",
+      "Seed treatment with 5g ZnSO4 per kg seed."
+    ]
+  },
+  {
+    "title": "Sorghum - Iron Deficiency",
+    "crop": "Sorghum",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, striped appearance, stunted growth.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 10 kg/ha.",
+      "Soil acidification with sulfur 200 kg/ha."
+    ]
+  },
+  {
+    "title": "Oats - Nitrogen Deficiency",
+    "crop": "Oats",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow-green leaves, reduced tillering, stunted growth, low grain and fodder yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (50% basal, 50% at tillering).",
+      "Top dressing with 30 kg N/ha at 30 DAS.",
+      "Foliar spray of 2% urea at boot stage."
+    ]
+  },
+  {
+    "title": "Oats - Phosphorus Deficiency",
+    "crop": "Oats",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed maturity, reduced yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Band placement of phosphorus fertilizer."
+    ]
+  },
+  {
+    "title": "Oats - Potassium Deficiency",
+    "crop": "Oats",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak straw, lodging, poor grain quality.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 30-40 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at tillering stage.",
+      "Use potassium sulfate 25 kg/ha."
+    ]
+  },
+  {
+    "title": "Oats - Zinc Deficiency",
+    "crop": "Oats",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic streaks on leaves, stunted growth, delayed maturity, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 25-30 DAS.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Oats - Manganese Deficiency",
+    "crop": "Oats",
+    "deficiency": "Manganese Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, gray speck, reduced growth, low yield.",
+    "cause": "Manganese deficiency.",
+    "solutions": [
+      "Foliar spray of 0.5% manganese sulfate.",
+      "Apply MnSO4 10 kg/ha as basal application.",
+      "Soil acidification if pH is high."
+    ]
+  },
+  {
+    "title": "Carrot - Nitrogen Deficiency",
+    "crop": "Carrot",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin roots, hairy roots, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 60-80 kg/ha in split doses (30% at sowing, 35% at 30 DAS, 35% at 45 DAS).",
+      "Side dressing with 20 kg N/ha at root development stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Carrot - Phosphorus Deficiency",
+    "crop": "Carrot",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, short roots, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Carrot - Potassium Deficiency",
+    "crop": "Carrot",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, poor root color, cracked roots, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at root development stage.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Carrot - Boron Deficiency",
+    "crop": "Carrot",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Cracked roots, hollow roots, brown spots in roots, bitter taste, poor quality.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 8-10 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at root development stage.",
+      "Soil application of solubor 4 kg/ha."
+    ]
+  },
+  {
+    "title": "Carrot - Calcium Deficiency",
+    "crop": "Carrot",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Tip burn on leaves, cracked roots, poor root quality, reduced storage life.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at sowing.",
+      "Foliar spray of 0.5% calcium chloride.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Radish - Nitrogen Deficiency",
+    "crop": "Radish",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin roots, pungent taste, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 50-60 kg/ha in split doses (40% at sowing, 60% at 15 DAS).",
+      "Side dressing with 15 kg N/ha at root development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Radish - Phosphorus Deficiency",
+    "crop": "Radish",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, short roots, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 60-80 kg/ha as basal dose.",
+      "Use SSP 250 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Radish - Potassium Deficiency",
+    "crop": "Radish",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, poor root color, cracked roots, pungent taste.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 40-50 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at root development stage.",
+      "Use potassium sulfate 35 kg/ha."
+    ]
+  },
+  {
+    "title": "Radish - Boron Deficiency",
+    "crop": "Radish",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Cracked roots, hollow roots, brown heart, bitter taste, poor quality.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 6-8 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at root development.",
+      "Soil application of solubor 3-4 kg/ha."
+    ]
+  },
+  {
+    "title": "Radish - Calcium Deficiency",
+    "crop": "Radish",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Tip burn on leaves, cracked roots, poor root quality, reduced crispness.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 100-150 kg/ha at sowing.",
+      "Foliar spray of 0.5% calcium chloride.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Beetroot - Nitrogen Deficiency",
+    "crop": "Beetroot",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small roots, poor color, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at sowing, 35% at 30 DAS, 35% at 45 DAS).",
+      "Side dressing with 25 kg N/ha at root development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Beetroot - Phosphorus Deficiency",
+    "crop": "Beetroot",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, small roots, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Beetroot - Potassium Deficiency",
+    "crop": "Beetroot",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, poor root color, zoning in roots, reduced sugar content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at root development stage.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Beetroot - Boron Deficiency",
+    "crop": "Beetroot",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Heart rot, black spots in roots, cracked roots, poor quality, reduced storage life.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 10 kg/ha as basal application.",
+      "Foliar spray of 0.2% borax at root development stage.",
+      "Soil application of solubor 5 kg/ha."
+    ]
+  },
+  {
+    "title": "Beetroot - Magnesium Deficiency",
+    "crop": "Beetroot",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, poor root color, reduced sugar content.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Cucumber - Nitrogen Deficiency",
+    "crop": "Cucumber",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin vines, small fruits, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 25 kg N/ha at vine development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Cucumber - Phosphorus Deficiency",
+    "crop": "Cucumber",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, small fruits.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at planting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Cucumber - Potassium Deficiency",
+    "crop": "Cucumber",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit quality, bitter fruits, reduced yield.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium nitrate 5 kg/ha as foliar spray."
+    ]
+  },
+  {
+    "title": "Cucumber - Magnesium Deficiency",
+    "crop": "Cucumber",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Cucumber - Calcium Deficiency",
+    "crop": "Cucumber",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Blossom end rot on fruits, tip burn on young leaves, fruit cracking, poor quality.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Pumpkin - Nitrogen Deficiency",
+    "crop": "Pumpkin",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted vines, small fruits, reduced yield, poor fruit quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 25 kg N/ha at vine development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Pumpkin - Phosphorus Deficiency",
+    "crop": "Pumpkin",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, small fruits.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at planting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Pumpkin - Potassium Deficiency",
+    "crop": "Pumpkin",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit color, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Pumpkin - Calcium Deficiency",
+    "crop": "Pumpkin",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Blossom end rot on fruits, fruit cracking, poor fruit quality, reduced storage life.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Pumpkin - Magnesium Deficiency",
+    "crop": "Pumpkin",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced fruit size and quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Bottle Gourd - Nitrogen Deficiency",
+    "crop": "Bottle Gourd",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted vines, thin stems, small fruits, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 25 kg N/ha at vine development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Bottle Gourd - Phosphorus Deficiency",
+    "crop": "Bottle Gourd",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, fruit drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at planting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Bottle Gourd - Potassium Deficiency",
+    "crop": "Bottle Gourd",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit quality, bitter fruits.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium nitrate 5 kg/ha as foliar spray."
+    ]
+  },
+  {
+    "title": "Bottle Gourd - Calcium Deficiency",
+    "crop": "Bottle Gourd",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Blossom end rot on fruits, fruit cracking, poor fruit quality, bitter taste.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Bottle Gourd - Magnesium Deficiency",
+    "crop": "Bottle Gourd",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Bitter Gourd - Nitrogen Deficiency",
+    "crop": "Bitter Gourd",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted vines, thin stems, small fruits, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 25 kg N/ha at vine development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Bitter Gourd - Phosphorus Deficiency",
+    "crop": "Bitter Gourd",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, fruit drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at planting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Bitter Gourd - Potassium Deficiency",
+    "crop": "Bitter Gourd",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit quality, excessive bitterness.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Bitter Gourd - Magnesium Deficiency",
+    "crop": "Bitter Gourd",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Bitter Gourd - Zinc Deficiency",
+    "crop": "Bitter Gourd",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, chlorotic leaves, stunted growth, reduced fruit set, small fruits.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 and 45 DAT.",
+      "Soil application around plant base."
+    ]
+  },
+  {
+    "title": "Okra - Nitrogen Deficiency",
+    "crop": "Okra",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin stems, small pods, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at sowing, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 25 kg N/ha at flowering stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Okra - Phosphorus Deficiency",
+    "crop": "Okra",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, small pods.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Okra - Potassium Deficiency",
+    "crop": "Okra",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, pod drop, poor pod quality, reduced yield.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Okra - Zinc Deficiency",
+    "crop": "Okra",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, chlorotic leaves, stunted growth, reduced pod formation.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 and 45 DAS.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Okra - Magnesium Deficiency",
+    "crop": "Okra",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, leaf curling, reduced pod size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 25-30 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300 kg/ha."
+    ]
+  },
+  {
+    "title": "Spinach - Nitrogen Deficiency",
+    "crop": "Spinach",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small leaves, reduced yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 60-80 kg/ha in split doses (40% at sowing, 30% at 20 DAS, 30% at 35 DAS).",
+      "Side dressing with 20 kg N/ha at leaf development.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Spinach - Phosphorus Deficiency",
+    "crop": "Spinach",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, stunted growth, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 60-80 kg/ha as basal dose.",
+      "Use SSP 250 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Spinach - Potassium Deficiency",
+    "crop": "Spinach",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, poor leaf quality, reduced yield.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 40-50 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at leaf development stage.",
+      "Use potassium sulfate 35 kg/ha."
+    ]
+  },
+  {
+    "title": "Spinach - Iron Deficiency",
+    "crop": "Spinach",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, yellow leaves with green veins, stunted growth.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 5-8 kg/ha.",
+      "Soil acidification with sulfur 100 kg/ha."
+    ]
+  },
+  {
+    "title": "Spinach - Magnesium Deficiency",
+    "crop": "Spinach",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, poor leaf quality, reduced yield.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 20-25 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 250 kg/ha."
+    ]
+  },
+  {
+    "title": "Lettuce - Nitrogen Deficiency",
+    "crop": "Lettuce",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small heads, loose heads, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 60-80 kg/ha in split doses (30% at transplanting, 35% at 20 DAT, 35% at 35 DAT).",
+      "Side dressing with 20 kg N/ha at head formation.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Lettuce - Phosphorus Deficiency",
+    "crop": "Lettuce",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed head formation, small heads.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 60-80 kg/ha as basal dose.",
+      "Use SSP 250 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at 20 DAT."
+    ]
+  },
+  {
+    "title": "Lettuce - Potassium Deficiency",
+    "crop": "Lettuce",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, tip burn, poor head quality, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 50-60 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at head formation stage.",
+      "Use potassium sulfate 40 kg/ha."
+    ]
+  },
+  {
+    "title": "Lettuce - Calcium Deficiency",
+    "crop": "Lettuce",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Tip burn on inner leaves, brown spots on leaves, poor head quality, bitter taste.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at head formation.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Lettuce - Iron Deficiency",
+    "crop": "Lettuce",
+    "deficiency": "Iron Deficiency",
+    "symptoms": "Interveinal chlorosis on young leaves, white or yellow leaves, stunted growth.",
+    "cause": "Iron deficiency, common in alkaline soils.",
+    "solutions": [
+      "Foliar spray of 0.5% FeSO4 solution.",
+      "Apply iron chelate (Fe-EDTA) 5-8 kg/ha.",
+      "Soil acidification with sulfur 100 kg/ha."
+    ]
+  },
+  {
+    "title": "Bell Pepper - Nitrogen Deficiency",
+    "crop": "Bell Pepper",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced branching, small fruits, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).",
+      "Side dressing with 30 kg N/ha at fruit set.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Bell Pepper - Phosphorus Deficiency",
+    "crop": "Bell Pepper",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, fruit drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350 kg/ha at transplanting.",
+      "Foliar spray of 2% DAP at flowering stage."
+    ]
+  },
+  {
+    "title": "Bell Pepper - Potassium Deficiency",
+    "crop": "Bell Pepper",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf margins, fruit drop, poor fruit color, thin fruit walls, blossom end rot.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at flowering and fruiting stages.",
+      "Use potassium nitrate 5 kg/ha as foliar spray."
+    ]
+  },
+  {
+    "title": "Bell Pepper - Calcium Deficiency",
+    "crop": "Bell Pepper",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Blossom end rot on fruits, tip burn on young leaves, fruit cracking, poor fruit quality.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at planting.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Bell Pepper - Magnesium Deficiency",
+    "crop": "Bell Pepper",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, upward curling of leaves, reduced fruit size.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 30-40 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400 kg/ha."
+    ]
+  },
+  {
+    "title": "Jute - Nitrogen Deficiency",
+    "crop": "Jute",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin stems, poor fiber quality, reduced yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (50% at 15 DAS, 50% at 30 DAS).",
+      "Side dressing with 30 kg N/ha at vegetative stage.",
+      "Foliar spray of 2% urea at 45 DAS."
+    ]
+  },
+  {
+    "title": "Jute - Phosphorus Deficiency",
+    "crop": "Jute",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed maturity, weak fiber.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Jute - Potassium Deficiency",
+    "crop": "Jute",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak stems, poor fiber quality, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 50-60 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at 30 and 45 DAS.",
+      "Use potassium sulfate 40 kg/ha."
+    ]
+  },
+  {
+    "title": "Jute - Zinc Deficiency",
+    "crop": "Jute",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic leaves, stunted growth, reduced fiber length, delayed maturity.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 DAS.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Jute - Sulfur Deficiency",
+    "crop": "Jute",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, poor fiber quality, reduced yield.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at sowing.",
+      "Use ammonium sulfate 100 kg/ha.",
+      "Apply elemental sulfur 25 kg/ha."
+    ]
+  },
+  {
+    "title": "Tea - Nitrogen Deficiency",
+    "crop": "Tea",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, reduced shoot growth, small leaves, poor quality, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (monthly applications during growing season).",
+      "Foliar spray of 1% urea after each plucking round.",
+      "Apply ammonium sulfate 150 kg/ha annually."
+    ]
+  },
+  {
+    "title": "Tea - Phosphorus Deficiency",
+    "crop": "Tea",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced shoot growth, low yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 200-250 kg/ha annually.",
+      "Use SSP 150 kg/ha in split doses.",
+      "Apply bone meal 100 kg/ha."
+    ]
+  },
+  {
+    "title": "Tea - Potassium Deficiency",
+    "crop": "Tea",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, poor shoot quality, reduced yield, low quality.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses.",
+      "Foliar spray of 1% KCl monthly during growing season.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Tea - Magnesium Deficiency",
+    "crop": "Tea",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, reduced shoot growth, poor quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 40-50 kg/ha annually.",
+      "Foliar spray of 2% MgSO4 solution monthly.",
+      "Use dolomitic limestone 500 kg/ha."
+    ]
+  },
+  {
+    "title": "Tea - Zinc Deficiency",
+    "crop": "Tea",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, chlorotic leaves, stunted shoot growth, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25-30 kg/ha annually.",
+      "Foliar spray of 0.5% ZnSO4 after each plucking.",
+      "Soil application around bush base."
+    ]
+  },
+  {
+    "title": "Coffee - Nitrogen Deficiency",
+    "crop": "Coffee",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, reduced shoot growth, small berries, low yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 150-200g per plant in split doses (March, June, September).",
+      "Foliar spray of 1% urea after flowering.",
+      "Apply organic manures 10-15 kg per plant annually."
+    ]
+  },
+  {
+    "title": "Coffee - Phosphorus Deficiency",
+    "crop": "Coffee",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced flowering, berry drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 200-250g per plant annually.",
+      "Use SSP 300-400g per plant in split doses.",
+      "Apply bone meal 150g per plant."
+    ]
+  },
+  {
+    "title": "Coffee - Potassium Deficiency",
+    "crop": "Coffee",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, berry drop, poor bean quality, die-back.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 200-250g per plant in split doses.",
+      "Foliar spray of 1% KCl at berry development stage.",
+      "Use potassium sulfate 150g per plant."
+    ]
+  },
+  {
+    "title": "Coffee - Zinc Deficiency",
+    "crop": "Coffee",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, rosetting, interveinal chlorosis, reduced berry formation.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 50-75g per plant annually.",
+      "Foliar spray of 0.5% ZnSO4 at flowering and berry set.",
+      "Soil application around plant base."
+    ]
+  },
+  {
+    "title": "Coffee - Boron Deficiency",
+    "crop": "Coffee",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Die-back of shoots, berry drop, hollow beans, poor bean quality, reduced yield.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 25-30g per plant annually.",
+      "Foliar spray of 0.2% borax at flowering stage.",
+      "Soil application around plant base."
+    ]
+  },
+  {
+    "title": "Rubber - Nitrogen Deficiency",
+    "crop": "Rubber",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, reduced growth, thin bark, low latex yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 300-400g per tree in split doses (March, June, September).",
+      "Foliar spray of 1% urea during growing season.",
+      "Apply organic manures 20-25 kg per tree annually."
+    ]
+  },
+  {
+    "title": "Rubber - Phosphorus Deficiency",
+    "crop": "Rubber",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced growth, low latex yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 400-500g per tree annually.",
+      "Use SSP 600-800g per tree in split doses.",
+      "Apply bone meal 300g per tree."
+    ]
+  },
+  {
+    "title": "Rubber - Potassium Deficiency",
+    "crop": "Rubber",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, bark cracking, low latex yield, poor quality.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 400-500g per tree in split doses.",
+      "Foliar spray of 1% KCl during growing season.",
+      "Use potassium sulfate 300g per tree."
+    ]
+  },
+  {
+    "title": "Rubber - Magnesium Deficiency",
+    "crop": "Rubber",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, premature leaf fall, reduced latex yield.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 200-250g per tree annually.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 2-3 kg per tree."
+    ]
+  },
+  {
+    "title": "Rubber - Zinc Deficiency",
+    "crop": "Rubber",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, rosetting, chlorotic leaves, reduced growth, low latex yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 100-150g per tree annually.",
+      "Foliar spray of 0.5% ZnSO4 during growing season.",
+      "Soil application around tree base."
+    ]
+  },
+  {
+    "title": "Coconut - Nitrogen Deficiency",
+    "crop": "Coconut",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow fronds, stunted growth, small nuts, reduced yield, poor copra quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 1-1.5 kg per palm in split doses (quarterly applications).",
+      "Foliar spray of 1% urea on crown.",
+      "Apply organic manures 25-30 kg per palm annually."
+    ]
+  },
+  {
+    "title": "Coconut - Phosphorus Deficiency",
+    "crop": "Coconut",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green fronds, poor root development, delayed flowering, nut drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 1-1.5 kg per palm annually.",
+      "Use SSP 2-2.5 kg per palm in split doses.",
+      "Apply bone meal 1 kg per palm."
+    ]
+  },
+  {
+    "title": "Coconut - Potassium Deficiency",
+    "crop": "Coconut",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Orange-yellow discoloration on frond tips, premature nut fall, small nuts, button shedding.",
+    "cause": "Potassium deficiency (critical for coconut).",
+    "solutions": [
+      "Apply MOP 1.5-2 kg per palm in split doses (quarterly).",
+      "Foliar spray of 1% KCl on crown.",
+      "Use potassium sulfate 1.5 kg per palm."
+    ]
+  },
+  {
+    "title": "Coconut - Magnesium Deficiency",
+    "crop": "Coconut",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older fronds, orange-yellow discoloration, premature frond death.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 500-600g per palm annually.",
+      "Foliar spray of 2% MgSO4 solution on crown.",
+      "Use dolomitic limestone 2 kg per palm."
+    ]
+  },
+  {
+    "title": "Coconut - Boron Deficiency",
+    "crop": "Coconut",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Corrugated leaves, nut drop, small nuts, poor copra quality, reduced yield.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 50-75g per palm annually.",
+      "Foliar spray of 0.2% borax on crown.",
+      "Soil application in basin around palm."
+    ]
+  },
+  {
+    "title": "Areca Nut - Nitrogen Deficiency",
+    "crop": "Areca Nut",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow fronds, stunted growth, small nuts, reduced yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 500-600g per palm in split doses (quarterly applications).",
+      "Foliar spray of 1% urea on crown.",
+      "Apply organic manures 15-20 kg per palm annually."
+    ]
+  },
+  {
+    "title": "Areca Nut - Phosphorus Deficiency",
+    "crop": "Areca Nut",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green fronds, poor root development, delayed flowering, nut drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 500-600g per palm annually.",
+      "Use SSP 1-1.5 kg per palm in split doses.",
+      "Apply bone meal 500g per palm."
+    ]
+  },
+  {
+    "title": "Areca Nut - Potassium Deficiency",
+    "crop": "Areca Nut",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of frond tips, premature nut fall, small nuts, reduced yield.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 800-1000g per palm in split doses (quarterly).",
+      "Foliar spray of 1% KCl on crown.",
+      "Use potassium sulfate 700g per palm."
+    ]
+  },
+  {
+    "title": "Areca Nut - Magnesium Deficiency",
+    "crop": "Areca Nut",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older fronds, yellowing, premature frond death.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 300-400g per palm annually.",
+      "Foliar spray of 2% MgSO4 solution on crown.",
+      "Use dolomitic limestone 1.5 kg per palm."
+    ]
+  },
+  {
+    "title": "Areca Nut - Boron Deficiency",
+    "crop": "Areca Nut",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Nut drop, small nuts, poor quality, reduced yield, corrugated leaves.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 30-40g per palm annually.",
+      "Foliar spray of 0.2% borax on crown.",
+      "Soil application in basin around palm."
+    ]
+  },
+  {
+    "title": "Cashew - Nitrogen Deficiency",
+    "crop": "Cashew",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, reduced shoot growth, small nuts, low yield, poor kernel quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 500-600g per tree in split doses (March and September).",
+      "Foliar spray of 1% urea after flowering.",
+      "Apply organic manures 15-20 kg per tree annually."
+    ]
+  },
+  {
+    "title": "Cashew - Phosphorus Deficiency",
+    "crop": "Cashew",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced flowering, nut drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 500-600g per tree annually.",
+      "Use SSP 1-1.5 kg per tree in split doses.",
+      "Apply bone meal 500g per tree."
+    ]
+  },
+  {
+    "title": "Cashew - Potassium Deficiency",
+    "crop": "Cashew",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, nut drop, poor kernel quality, low yield.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 500-600g per tree in split doses.",
+      "Foliar spray of 1% KCl at nut development stage.",
+      "Use potassium sulfate 400g per tree."
+    ]
+  },
+  {
+    "title": "Cashew - Zinc Deficiency",
+    "crop": "Cashew",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, rosetting, chlorotic leaves, reduced nut formation, low yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 100-150g per tree annually.",
+      "Foliar spray of 0.5% ZnSO4 at flowering and nut set.",
+      "Soil application around tree base."
+    ]
+  },
+  {
+    "title": "Cashew - Boron Deficiency",
+    "crop": "Cashew",
+    "deficiency": "Boron Deficiency",
+    "symptoms": "Die-back of shoots, nut drop, poor kernel development, reduced yield.",
+    "cause": "Boron deficiency.",
+    "solutions": [
+      "Apply borax 30-40g per tree annually.",
+      "Foliar spray of 0.2% borax at flowering stage.",
+      "Soil application around tree base."
+    ]
+  },
+  {
+    "title": "Turmeric - Nitrogen Deficiency",
+    "crop": "Turmeric",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin rhizomes, low yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at planting, 35% at 45 DAP, 35% at 90 DAP).",
+      "Side dressing with 30 kg N/ha at tillering stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Turmeric - Phosphorus Deficiency",
+    "crop": "Turmeric",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, small rhizomes, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350-400 kg/ha at planting.",
+      "Band placement near rhizome zone."
+    ]
+  },
+  {
+    "title": "Turmeric - Potassium Deficiency",
+    "crop": "Turmeric",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, small rhizomes, poor quality, low curcumin content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses (50% at 45 DAP, 50% at 90 DAP).",
+      "Foliar spray of 1% KCl at rhizome development stage.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Turmeric - Zinc Deficiency",
+    "crop": "Turmeric",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic leaves, stunted growth, small rhizomes, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25-30 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 60 and 90 DAP.",
+      "Soil application around plant base."
+    ]
+  },
+  {
+    "title": "Turmeric - Magnesium Deficiency",
+    "crop": "Turmeric",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, reduced rhizome size, poor quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 30-40 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400 kg/ha."
+    ]
+  },
+  {
+    "title": "Ginger - Nitrogen Deficiency",
+    "crop": "Ginger",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, thin rhizomes, low yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-120 kg/ha in split doses (30% at planting, 35% at 45 DAP, 35% at 90 DAP).",
+      "Side dressing with 30 kg N/ha at tillering stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Ginger - Phosphorus Deficiency",
+    "crop": "Ginger",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, small rhizomes, delayed maturity.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 100-125 kg/ha as basal dose.",
+      "Use SSP 350-400 kg/ha at planting.",
+      "Band placement near rhizome zone."
+    ]
+  },
+  {
+    "title": "Ginger - Potassium Deficiency",
+    "crop": "Ginger",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, small rhizomes, poor quality, low oil content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 80-100 kg/ha in split doses (50% at 45 DAP, 50% at 90 DAP).",
+      "Foliar spray of 1% KCl at rhizome development stage.",
+      "Use potassium sulfate 60 kg/ha."
+    ]
+  },
+  {
+    "title": "Ginger - Zinc Deficiency",
+    "crop": "Ginger",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic leaves, stunted growth, small rhizomes, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 25-30 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 60 and 90 DAP.",
+      "Soil application around plant base."
+    ]
+  },
+  {
+    "title": "Ginger - Magnesium Deficiency",
+    "crop": "Ginger",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, reduced rhizome size, poor quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 30-40 kg/ha.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400 kg/ha."
+    ]
+  },
+  {
+    "title": "Garlic - Nitrogen Deficiency",
+    "crop": "Garlic",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small bulbs, reduced clove formation, low yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at 30 DAP, 35% at 45 DAP).",
+      "Side dressing with 25 kg N/ha at bulb initiation.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Garlic - Phosphorus Deficiency",
+    "crop": "Garlic",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed bulb formation, small bulbs.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 80-100 kg/ha as basal dose.",
+      "Use SSP 300 kg/ha at planting.",
+      "Band placement near seed zone."
+    ]
+  },
+  {
+    "title": "Garlic - Potassium Deficiency",
+    "crop": "Garlic",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing of leaf tips, small bulbs, poor clove quality, reduced storage life.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 60-80 kg/ha in split doses.",
+      "Foliar spray of 1% KCl at bulb development stage.",
+      "Use potassium sulfate 50 kg/ha."
+    ]
+  },
+  {
+    "title": "Garlic - Sulfur Deficiency",
+    "crop": "Garlic",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Pale green to yellow leaves, reduced pungency, small bulbs, poor quality.",
+    "cause": "Sulfur deficiency (critical for garlic).",
+    "solutions": [
+      "Apply gypsum 200-250 kg/ha at planting.",
+      "Use ammonium sulfate instead of urea.",
+      "Apply elemental sulfur 30 kg/ha."
+    ]
+  },
+  {
+    "title": "Garlic - Zinc Deficiency",
+    "crop": "Garlic",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Twisted and distorted leaves, stunted growth, small bulbs, reduced yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 20-25 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 and 45 DAP.",
+      "Clove treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Black Pepper - Nitrogen Deficiency",
+    "crop": "Black Pepper",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, reduced vine growth, small berries, low yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 100-150g per vine in split doses (March, June, September).",
+      "Foliar spray of 1% urea during growing season.",
+      "Apply organic manures 10-15 kg per vine annually."
+    ]
+  },
+  {
+    "title": "Black Pepper - Phosphorus Deficiency",
+    "crop": "Black Pepper",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced flowering, berry drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 150-200g per vine annually.",
+      "Use SSP 300-400g per vine in split doses.",
+      "Apply bone meal 150g per vine."
+    ]
+  },
+  {
+    "title": "Black Pepper - Potassium Deficiency",
+    "crop": "Black Pepper",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, berry drop, small berries, low piperine content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 200-250g per vine in split doses.",
+      "Foliar spray of 1% KCl at berry development stage.",
+      "Use potassium sulfate 150g per vine."
+    ]
+  },
+  {
+    "title": "Black Pepper - Magnesium Deficiency",
+    "crop": "Black Pepper",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, reduced berry size, poor quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 100-150g per vine annually.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 500g per vine."
+    ]
+  },
+  {
+    "title": "Black Pepper - Zinc Deficiency",
+    "crop": "Black Pepper",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, chlorotic leaves, reduced berry formation, low yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 50-75g per vine annually.",
+      "Foliar spray of 0.5% ZnSO4 at flowering and berry set.",
+      "Soil application around vine base."
+    ]
+  },
+  {
+    "title": "Cardamom - Nitrogen Deficiency",
+    "crop": "Cardamom",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small capsules, low yield, poor quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 75-100g per clump in split doses (March, June, September).",
+      "Foliar spray of 1% urea during growing season.",
+      "Apply organic manures 10 kg per clump annually."
+    ]
+  },
+  {
+    "title": "Cardamom - Phosphorus Deficiency",
+    "crop": "Cardamom",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, reduced flowering, capsule drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply rock phosphate 100-150g per clump annually.",
+      "Use SSP 250-300g per clump in split doses.",
+      "Apply bone meal 100g per clump."
+    ]
+  },
+  {
+    "title": "Cardamom - Potassium Deficiency",
+    "crop": "Cardamom",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, capsule drop, small capsules, low oil content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 150-200g per clump in split doses.",
+      "Foliar spray of 1% KCl at capsule development stage.",
+      "Use potassium sulfate 120g per clump."
+    ]
+  },
+  {
+    "title": "Cardamom - Magnesium Deficiency",
+    "crop": "Cardamom",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, reduced capsule size, poor quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 75-100g per clump annually.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 400g per clump."
+    ]
+  },
+  {
+    "title": "Cardamom - Zinc Deficiency",
+    "crop": "Cardamom",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Small leaves, chlorotic leaves, reduced capsule formation, low yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 40-50g per clump annually.",
+      "Foliar spray of 0.5% ZnSO4 at flowering and capsule set.",
+      "Soil application around clump base."
+    ]
+  },
+  {
+    "title": "Coriander - Nitrogen Deficiency",
+    "crop": "Coriander",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced branching, low seed yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 40-50 kg/ha in split doses (50% at sowing, 50% at 30 DAS).",
+      "Side dressing with 15 kg N/ha at branching stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Coriander - Phosphorus Deficiency",
+    "crop": "Coriander",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, low seed yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 60-80 kg/ha as basal dose.",
+      "Use SSP 250 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Coriander - Potassium Deficiency",
+    "crop": "Coriander",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak stems, poor seed quality, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 30-40 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering stage.",
+      "Use potassium sulfate 25 kg/ha."
+    ]
+  },
+  {
+    "title": "Coriander - Sulfur Deficiency",
+    "crop": "Coriander",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at sowing.",
+      "Use ammonium sulfate 50 kg/ha.",
+      "Apply elemental sulfur 20 kg/ha."
+    ]
+  },
+  {
+    "title": "Coriander - Zinc Deficiency",
+    "crop": "Coriander",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic leaves, stunted growth, reduced seed formation, low yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 15-20 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 DAS.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Cumin - Nitrogen Deficiency",
+    "crop": "Cumin",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, reduced branching, low seed yield.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 40-50 kg/ha in split doses (50% at sowing, 50% at 30 DAS).",
+      "Side dressing with 15 kg N/ha at branching stage.",
+      "Foliar spray of 1% urea at vegetative stage."
+    ]
+  },
+  {
+    "title": "Cumin - Phosphorus Deficiency",
+    "crop": "Cumin",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, low seed yield.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 60-80 kg/ha as basal dose.",
+      "Use SSP 250 kg/ha at sowing.",
+      "Band placement near seed row."
+    ]
+  },
+  {
+    "title": "Cumin - Potassium Deficiency",
+    "crop": "Cumin",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, weak stems, poor seed quality, lodging.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 30-40 kg/ha at sowing.",
+      "Foliar spray of 1% KCl at flowering stage.",
+      "Use potassium sulfate 25 kg/ha."
+    ]
+  },
+  {
+    "title": "Cumin - Sulfur Deficiency",
+    "crop": "Cumin",
+    "deficiency": "Sulfur Deficiency",
+    "symptoms": "Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.",
+    "cause": "Sulfur deficiency.",
+    "solutions": [
+      "Apply gypsum 150-200 kg/ha at sowing.",
+      "Use ammonium sulfate 50 kg/ha.",
+      "Apply elemental sulfur 20 kg/ha."
+    ]
+  },
+  {
+    "title": "Cumin - Zinc Deficiency",
+    "crop": "Cumin",
+    "deficiency": "Zinc Deficiency",
+    "symptoms": "Chlorotic leaves, stunted growth, reduced seed formation, low yield.",
+    "cause": "Zinc deficiency.",
+    "solutions": [
+      "Apply ZnSO4 15-20 kg/ha as basal application.",
+      "Foliar spray of 0.5% ZnSO4 at 30 DAS.",
+      "Seed treatment with zinc solution."
+    ]
+  },
+  {
+    "title": "Papaya - Nitrogen Deficiency",
+    "crop": "Papaya",
+    "deficiency": "Nitrogen Deficiency",
+    "symptoms": "Pale yellow leaves, stunted growth, small fruits, reduced yield, poor fruit quality.",
+    "cause": "Nitrogen deficiency.",
+    "solutions": [
+      "Apply urea 200-250g per plant monthly during growing season.",
+      "Foliar spray of 1% urea at vegetative stage.",
+      "Apply organic manures 10-15 kg per plant annually."
+    ]
+  },
+  {
+    "title": "Papaya - Phosphorus Deficiency",
+    "crop": "Papaya",
+    "deficiency": "Phosphorus Deficiency",
+    "symptoms": "Dark green or purple leaves, poor root development, delayed flowering, fruit drop.",
+    "cause": "Phosphorus deficiency.",
+    "solutions": [
+      "Apply DAP 150-200g per plant in split doses.",
+      "Use SSP 400-500g per plant annually.",
+      "Apply bone meal 150g per plant."
+    ]
+  },
+  {
+    "title": "Papaya - Potassium Deficiency",
+    "crop": "Papaya",
+    "deficiency": "Potassium Deficiency",
+    "symptoms": "Yellowing and browning of leaf margins, fruit drop, poor fruit quality, low sugar content.",
+    "cause": "Potassium deficiency.",
+    "solutions": [
+      "Apply MOP 200-250g per plant in split doses.",
+      "Foliar spray of 1% KCl at fruit development stage.",
+      "Use potassium sulfate 150g per plant."
+    ]
+  },
+  {
+    "title": "Papaya - Calcium Deficiency",
+    "crop": "Papaya",
+    "deficiency": "Calcium Deficiency",
+    "symptoms": "Fruit cracking, poor fruit quality, bitter taste, reduced storage life.",
+    "cause": "Calcium deficiency.",
+    "solutions": [
+      "Apply gypsum 100-150g per plant monthly.",
+      "Foliar spray of 0.5% calcium chloride at fruit set.",
+      "Maintain consistent soil moisture."
+    ]
+  },
+  {
+    "title": "Papaya - Magnesium Deficiency",
+    "crop": "Papaya",
+    "deficiency": "Magnesium Deficiency",
+    "symptoms": "Interveinal chlorosis on older leaves, reduced fruit size, poor quality.",
+    "cause": "Magnesium deficiency.",
+    "solutions": [
+      "Apply magnesium sulfate 50-75g per plant monthly.",
+      "Foliar spray of 2% MgSO4 solution.",
+      "Use dolomitic limestone 300g per plant."
+    ]
+  }
+]

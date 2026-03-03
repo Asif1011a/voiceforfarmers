@@ -1,0 +1,335 @@
+=== CROP 43: TURMERIC ===
+
+Turmeric - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin rhizomes, low yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at planting, 35% at 45 DAP, 35% at 90 DAP).
+- Side dressing with 30 kg N/ha at tillering stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Turmeric - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, small rhizomes, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350-400 kg/ha at planting.
+- Band placement near rhizome zone.
+
+Turmeric - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, small rhizomes, poor quality, low curcumin content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses (50% at 45 DAP, 50% at 90 DAP).
+- Foliar spray of 1% KCl at rhizome development stage.
+- Use potassium sulfate 60 kg/ha.
+
+Turmeric - Zinc Deficiency
+Symptoms: Chlorotic leaves, stunted growth, small rhizomes, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25-30 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 60 and 90 DAP.
+- Soil application around plant base.
+
+Turmeric - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, reduced rhizome size, poor quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 30-40 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400 kg/ha.
+
+=== CROP 44: GINGER ===
+
+Ginger - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin rhizomes, low yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at planting, 35% at 45 DAP, 35% at 90 DAP).
+- Side dressing with 30 kg N/ha at tillering stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Ginger - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, small rhizomes, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350-400 kg/ha at planting.
+- Band placement near rhizome zone.
+
+Ginger - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, small rhizomes, poor quality, low oil content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses (50% at 45 DAP, 50% at 90 DAP).
+- Foliar spray of 1% KCl at rhizome development stage.
+- Use potassium sulfate 60 kg/ha.
+
+Ginger - Zinc Deficiency
+Symptoms: Chlorotic leaves, stunted growth, small rhizomes, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25-30 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 60 and 90 DAP.
+- Soil application around plant base.
+
+Ginger - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, reduced rhizome size, poor quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 30-40 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400 kg/ha.
+
+=== CROP 45: GARLIC ===
+
+Garlic - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small bulbs, reduced clove formation, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at 30 DAP, 35% at 45 DAP).
+- Side dressing with 25 kg N/ha at bulb initiation.
+- Foliar spray of 1% urea at vegetative stage.
+
+Garlic - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed bulb formation, small bulbs.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at planting.
+- Band placement near seed zone.
+
+Garlic - Potassium Deficiency
+Symptoms: Yellowing of leaf tips, small bulbs, poor clove quality, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at bulb development stage.
+- Use potassium sulfate 50 kg/ha.
+
+Garlic - Sulfur Deficiency
+Symptoms: Pale green to yellow leaves, reduced pungency, small bulbs, poor quality.
+Cause: Sulfur deficiency (critical for garlic).
+Solutions:
+- Apply gypsum 200-250 kg/ha at planting.
+- Use ammonium sulfate instead of urea.
+- Apply elemental sulfur 30 kg/ha.
+
+Garlic - Zinc Deficiency
+Symptoms: Twisted and distorted leaves, stunted growth, small bulbs, reduced yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 and 45 DAP.
+- Clove treatment with zinc solution.
+
+=== CROP 46: BLACK PEPPER ===
+
+Black Pepper - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, reduced vine growth, small berries, low yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-150g per vine in split doses (March, June, September).
+- Foliar spray of 1% urea during growing season.
+- Apply organic manures 10-15 kg per vine annually.
+
+Black Pepper - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced flowering, berry drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 150-200g per vine annually.
+- Use SSP 300-400g per vine in split doses.
+- Apply bone meal 150g per vine.
+
+Black Pepper - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, berry drop, small berries, low piperine content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 200-250g per vine in split doses.
+- Foliar spray of 1% KCl at berry development stage.
+- Use potassium sulfate 150g per vine.
+
+Black Pepper - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, reduced berry size, poor quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 100-150g per vine annually.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 500g per vine.
+
+Black Pepper - Zinc Deficiency
+Symptoms: Small leaves, chlorotic leaves, reduced berry formation, low yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 50-75g per vine annually.
+- Foliar spray of 0.5% ZnSO4 at flowering and berry set.
+- Soil application around vine base.
+
+=== CROP 47: CARDAMOM ===
+
+Cardamom - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small capsules, low yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 75-100g per clump in split doses (March, June, September).
+- Foliar spray of 1% urea during growing season.
+- Apply organic manures 10 kg per clump annually.
+
+Cardamom - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced flowering, capsule drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply rock phosphate 100-150g per clump annually.
+- Use SSP 250-300g per clump in split doses.
+- Apply bone meal 100g per clump.
+
+Cardamom - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, capsule drop, small capsules, low oil content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 150-200g per clump in split doses.
+- Foliar spray of 1% KCl at capsule development stage.
+- Use potassium sulfate 120g per clump.
+
+Cardamom - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, reduced capsule size, poor quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 75-100g per clump annually.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400g per clump.
+
+Cardamom - Zinc Deficiency
+Symptoms: Small leaves, chlorotic leaves, reduced capsule formation, low yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 40-50g per clump annually.
+- Foliar spray of 0.5% ZnSO4 at flowering and capsule set.
+- Soil application around clump base.
+
+=== CROP 48: CORIANDER ===
+
+Coriander - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced branching, low seed yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 40-50 kg/ha in split doses (50% at sowing, 50% at 30 DAS).
+- Side dressing with 15 kg N/ha at branching stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Coriander - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, low seed yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 60-80 kg/ha as basal dose.
+- Use SSP 250 kg/ha at sowing.
+- Band placement near seed row.
+
+Coriander - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak stems, poor seed quality, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 30-40 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering stage.
+- Use potassium sulfate 25 kg/ha.
+
+Coriander - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at sowing.
+- Use ammonium sulfate 50 kg/ha.
+- Apply elemental sulfur 20 kg/ha.
+
+Coriander - Zinc Deficiency
+Symptoms: Chlorotic leaves, stunted growth, reduced seed formation, low yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 15-20 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 DAS.
+- Seed treatment with zinc solution.
+
+=== CROP 49: CUMIN ===
+
+Cumin - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced branching, low seed yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 40-50 kg/ha in split doses (50% at sowing, 50% at 30 DAS).
+- Side dressing with 15 kg N/ha at branching stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Cumin - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, low seed yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 60-80 kg/ha as basal dose.
+- Use SSP 250 kg/ha at sowing.
+- Band placement near seed row.
+
+Cumin - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak stems, poor seed quality, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 30-40 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering stage.
+- Use potassium sulfate 25 kg/ha.
+
+Cumin - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, reduced oil content, low yield.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at sowing.
+- Use ammonium sulfate 50 kg/ha.
+- Apply elemental sulfur 20 kg/ha.
+
+Cumin - Zinc Deficiency
+Symptoms: Chlorotic leaves, stunted growth, reduced seed formation, low yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 15-20 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 DAS.
+- Seed treatment with zinc solution.
+
+=== CROP 50: PAPAYA ===
+
+Papaya - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small fruits, reduced yield, poor fruit quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 200-250g per plant monthly during growing season.
+- Foliar spray of 1% urea at vegetative stage.
+- Apply organic manures 10-15 kg per plant annually.
+
+Papaya - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, fruit drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 150-200g per plant in split doses.
+- Use SSP 400-500g per plant annually.
+- Apply bone meal 150g per plant.
+
+Papaya - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, fruit drop, poor fruit quality, low sugar content.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 200-250g per plant in split doses.
+- Foliar spray of 1% KCl at fruit development stage.
+- Use potassium sulfate 150g per plant.
+
+Papaya - Calcium Deficiency
+Symptoms: Fruit cracking, poor fruit quality, bitter taste, reduced storage life.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 100-150g per plant monthly.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture.
+
+Papaya - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, reduced fruit size, poor quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 50-75g per plant monthly.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300g per plant.

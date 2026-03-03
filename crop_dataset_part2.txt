@@ -1,0 +1,209 @@
+=== CROP 6: TOMATO ===
+
+Tomato - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin stems, small fruits, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).
+- Side dressing with 30 kg N/ha at fruit set.
+- Foliar spray of 1% urea at vegetative stage.
+
+Tomato - Phosphorus Deficiency
+Symptoms: Purple or dark green leaves, poor root development, delayed flowering, small fruits.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at transplanting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Tomato - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, uneven fruit ripening, poor fruit quality, blossom end rot.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium nitrate 5 kg/ha as foliar spray.
+
+Tomato - Calcium Deficiency
+Symptoms: Blossom end rot (dark sunken spots on fruit bottom), tip burn on young leaves, poor fruit quality.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture to improve calcium uptake.
+
+Tomato - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, upward curling of leaves, reduced fruit size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 30-40 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400 kg/ha.
+
+=== CROP 7: POTATO ===
+
+Potato - Nitrogen Deficiency
+Symptoms: Light green to yellow leaves, stunted growth, small tubers, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 120-150 kg/ha in split doses (50% at planting, 50% at earthing up).
+- Side dressing with 40 kg N/ha at tuber initiation.
+- Foliar spray of 2% urea at vegetative stage.
+
+Potato - Phosphorus Deficiency
+Symptoms: Dark green leaves with purple tinge, poor root development, delayed maturity, small tubers.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 150-175 kg/ha as basal dose.
+- Use SSP 450 kg/ha at planting.
+- Band placement near seed tubers.
+
+Potato - Potassium Deficiency
+Symptoms: Bronzing of leaves, scorching of leaf margins, poor tuber quality, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 100-120 kg/ha in split doses.
+- Foliar spray of 1% KCl at tuber bulking stage.
+- Use potassium sulfate 60 kg/ha.
+
+Potato - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced tuber size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 40-50 kg/ha.
+- Foliar spray of 2% MgSO4 at tuber initiation.
+- Use dolomitic limestone 500 kg/ha.
+
+Potato - Boron Deficiency
+Symptoms: Cracked tubers, internal brown spots, hollow heart, poor tuber quality.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10-12 kg/ha as basal application.
+- Foliar spray of 0.2% borax at tuber initiation.
+- Soil application of solubor 5 kg/ha.
+
+=== CROP 8: ONION ===
+
+Onion - Nitrogen Deficiency
+Symptoms: Pale yellow-green leaves, stunted growth, thin necks, small bulbs.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at 30 DAT, 35% at 45 DAT).
+- Side dressing with 30 kg N/ha at bulb initiation.
+- Foliar spray of 1% urea at vegetative stage.
+
+Onion - Phosphorus Deficiency
+Symptoms: Dark green leaves with purple tips, poor root development, delayed bulb formation.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at transplanting.
+- Foliar spray of 2% DAP at 30 DAT.
+
+Onion - Potassium Deficiency
+Symptoms: Yellowing of leaf tips, weak plants, poor bulb quality, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at bulb development stage.
+- Use potassium sulfate 50 kg/ha.
+
+Onion - Sulfur Deficiency
+Symptoms: Pale green to yellow leaves, reduced pungency, poor bulb quality, thin scales.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 200 kg/ha at planting.
+- Use ammonium sulfate instead of urea.
+- Apply elemental sulfur 25-30 kg/ha.
+
+Onion - Zinc Deficiency
+Symptoms: Twisted and distorted leaves, stunted growth, delayed maturity, small bulbs.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 and 45 DAT.
+- Seed treatment with zinc solution.
+
+=== CROP 9: CHICKPEA (GRAM) ===
+
+Chickpea - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced nodulation, low pod formation.
+Cause: Nitrogen deficiency or poor nodulation.
+Solutions:
+- Apply urea 20-25 kg/ha as starter dose.
+- Seed inoculation with Rhizobium culture.
+- Foliar spray of 2% urea at flowering if needed.
+
+Chickpea - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, low yield.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350-400 kg/ha at sowing.
+- Band placement of phosphorus near seed zone.
+
+Chickpea - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, weak stems, poor pod filling, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 40-50 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering and pod formation.
+- Use potassium-enriched organic manures.
+
+Chickpea - Zinc Deficiency
+Symptoms: Chlorotic leaves, stunted growth, reduced pod formation, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30-35 DAS.
+- Seed treatment with 5g ZnSO4 per kg seed.
+
+Chickpea - Boron Deficiency
+Symptoms: Flower drop, poor pod set, hollow stems, reduced seed formation.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10 kg/ha as basal application.
+- Foliar spray of 0.2% borax at flowering stage.
+- Soil application of solubor 4-5 kg/ha.
+
+=== CROP 10: SOYBEAN ===
+
+Soybean - Nitrogen Deficiency
+Symptoms: Pale yellow leaves starting from lower leaves, stunted growth, reduced nodulation, low yield.
+Cause: Nitrogen deficiency or poor nodulation.
+Solutions:
+- Seed inoculation with Bradyrhizobium culture.
+- Apply urea 20 kg/ha as starter dose if nodulation is poor.
+- Foliar spray of 2% urea at pod filling stage.
+
+Soybean - Phosphorus Deficiency
+Symptoms: Dark green leaves with purple tinge, poor root development, delayed maturity, low pod formation.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 125-150 kg/ha as basal dose.
+- Use SSP 400 kg/ha at sowing.
+- Band placement of phosphorus fertilizer.
+
+Soybean - Potassium Deficiency
+Symptoms: Yellowing and necrosis of leaf margins, weak stems, poor pod filling, shriveled seeds.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 50-60 kg/ha at sowing.
+- Foliar spray of 1% KCl at flowering and pod development.
+- Use potassium sulfate 40 kg/ha.
+
+Soybean - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, reduced nodulation, low protein content.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at sowing.
+- Use ammonium sulfate 100 kg/ha.
+- Apply elemental sulfur 20-25 kg/ha.
+
+Soybean - Manganese Deficiency
+Symptoms: Interveinal chlorosis on young leaves, brown spots on leaves, reduced yield.
+Cause: Manganese deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% manganese sulfate.
+- Apply MnSO4 10-15 kg/ha as basal application.
+- Soil acidification with sulfur application.

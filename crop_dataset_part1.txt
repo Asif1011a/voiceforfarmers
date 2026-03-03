@@ -1,0 +1,211 @@
+CROP NUTRIENT DEFICIENCY DATASET FOR RAG MODEL
+
+=== CROP 1: PADDY (RICE) ===
+
+Paddy (Rice) - Nitrogen Deficiency
+Symptoms: Plants become stunted and yellow in appearance first on lower leaves. In severe cases, leaves turn brown and die.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea as per LCC-based N management (e.g., 40 kg N/ha at tillering when LCC <4).
+- Foliar spray of 1% urea if symptoms appear 15 DAT.
+- Basal N enhancement by 50% for aged seedlings.
+
+Paddy (Rice) - Phosphorus Deficiency
+Symptoms: Dark green or purple coloration on leaves, stunted growth, delayed maturity, reduced tillering.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply Single Super Phosphate (SSP) at 60-80 kg/ha as basal dose.
+- Use DAP (Diammonium Phosphate) 50 kg/ha at planting.
+- Foliar spray of 2% DAP solution at tillering stage.
+
+Paddy (Rice) - Potassium Deficiency
+Symptoms: Brown scorching and curling of leaf tips, yellowing between veins, weak stems prone to lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply Muriate of Potash (MOP) 40-50 kg/ha at panicle initiation.
+- Split application: 50% basal and 50% at maximum tillering.
+- Foliar spray of 1% KCl solution.
+
+Paddy (Rice) - Zinc Deficiency
+Symptoms: Brown blotches on upper leaves, stunted growth, delayed maturity, reduced grain yield.
+Cause: Zinc deficiency.
+Solutions:
+- Apply Zinc Sulphate 25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 solution at 30 and 45 DAT.
+- Seed treatment with 2% ZnSO4 solution for 12 hours.
+
+Paddy (Rice) - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, leaves turn white or yellow while veins remain green.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% Ferrous Sulphate solution.
+- Apply FeSO4 10 kg/ha mixed with organic matter.
+- Acidify soil with sulfur application 200 kg/ha.
+
+=== CROP 2: WHEAT ===
+
+Wheat - Nitrogen Deficiency
+Symptoms: Pale yellow-green leaves, reduced tillering, stunted plant growth, lower grain protein content.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 120-150 kg/ha in split doses (50% basal, 25% at CRI, 25% at flowering).
+- Top dressing with 40 kg N/ha at crown root initiation stage.
+- Foliar spray of 2% urea at boot stage.
+
+Wheat - Phosphorus Deficiency
+Symptoms: Dark green or bluish-green leaves, purple tinge on older leaves, poor root development, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 375 kg/ha at sowing time.
+- Band placement of phosphorus near seed zone.
+
+Wheat - Potassium Deficiency
+Symptoms: Yellowing and scorching of leaf margins, weak straw, increased lodging, shriveled grains.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 40-60 kg/ha at sowing.
+- Foliar spray of 1% KCl at tillering and flowering stages.
+- Use potassium-enriched organic manures.
+
+Wheat - Zinc Deficiency
+Symptoms: Chlorotic streaks on leaves, bronzing of leaves, reduced plant height, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 + 0.25% lime at 30-35 DAS.
+- Seed treatment with 5g ZnSO4 per kg seed.
+
+Wheat - Sulfur Deficiency
+Symptoms: Uniform yellowing of young leaves, stunted growth, thin stems, reduced grain yield.
+Cause: Sulfur deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at sowing.
+- Use ammonium sulfate instead of urea.
+- Apply elemental sulfur 20-30 kg/ha.
+
+=== CROP 3: MAIZE (CORN) ===
+
+Maize - Nitrogen Deficiency
+Symptoms: V-shaped yellowing starting from leaf tip, older leaves turn yellow first, stunted growth.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 150-200 kg/ha in split doses (1/3 basal, 1/3 at knee-high, 1/3 at tasseling).
+- Side dressing with 60 kg N/ha at 6-leaf stage.
+- Foliar spray of 2% urea at vegetative stage.
+
+Maize - Phosphorus Deficiency
+Symptoms: Purple or reddish coloration on leaves and stems, poor root development, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 150 kg/ha as basal dose.
+- Band placement of SSP 400 kg/ha near seed row.
+- Foliar spray of 2% DAP at 4-6 leaf stage.
+
+Maize - Potassium Deficiency
+Symptoms: Yellowing and necrosis of leaf margins, weak stalks, poor ear development, lodging.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha at planting.
+- Split application: 50% basal and 50% at knee-high stage.
+- Foliar spray of 1% KCl at tasseling.
+
+Maize - Zinc Deficiency
+Symptoms: White or yellow bands on either side of midrib, stunted growth, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25-30 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 and 45 DAS.
+- Seed treatment with chelated zinc.
+
+Maize - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, purple or red coloration, premature leaf death.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate (Epsom salt) 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 500 kg/ha.
+
+=== CROP 4: COTTON ===
+
+Cotton - Nitrogen Deficiency
+Symptoms: Pale green to yellow leaves, reduced plant height, premature boll shedding, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 150-180 kg/ha in split doses (25% basal, 50% at square formation, 25% at flowering).
+- Side dressing with 40 kg N/ha at peak square stage.
+- Foliar spray of 2% urea at boll development.
+
+Cotton - Phosphorus Deficiency
+Symptoms: Dark green leaves with purple tinge, delayed maturity, poor boll development, reduced lint quality.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 125-150 kg/ha as basal dose.
+- Use SSP 400 kg/ha at planting.
+- Foliar spray of 2% DAP at square formation.
+
+Cotton - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, premature boll opening, poor fiber quality, increased pest attack.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses (50% basal, 50% at flowering).
+- Foliar spray of 1% KCl at square and boll formation stages.
+- Use potassium nitrate 10 kg/ha as foliar spray.
+
+Cotton - Zinc Deficiency
+Symptoms: Small leaves with interveinal chlorosis, shortened internodes, rosetting, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30, 45, and 60 DAS.
+- Seed treatment with 5g ZnSO4 per kg seed.
+
+Cotton - Boron Deficiency
+Symptoms: Thickened and brittle leaves, shedding of squares and bolls, hollow stems, poor fiber development.
+Cause: Boron deficiency.
+Solutions:
+- Apply borax 10-15 kg/ha as basal application.
+- Foliar spray of 0.2% borax at square formation and flowering.
+- Soil application of solubor 5 kg/ha.
+
+=== CROP 5: SUGARCANE ===
+
+Sugarcane - Nitrogen Deficiency
+Symptoms: Yellowing of older leaves, thin stalks, reduced tillering, low sugar content.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 300-350 kg/ha in split doses (1/3 at planting, 1/3 at 45 DAP, 1/3 at 90 DAP).
+- Top dressing with 60 kg N/ha at tillering stage.
+- Foliar spray of 2% urea at grand growth phase.
+
+Sugarcane - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, reduced tillering, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply SSP 500-600 kg/ha as basal dose.
+- Use DAP 200 kg/ha at planting.
+- Band placement of phosphorus in furrows.
+
+Sugarcane - Potassium Deficiency
+Symptoms: Yellow or brown leaf margins, weak stalks, increased lodging, reduced sugar recovery.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 100-120 kg/ha in split doses (50% at planting, 50% at 90 DAP).
+- Foliar spray of 1% KCl at tillering and grand growth stages.
+- Use potassium-enriched press mud.
+
+Sugarcane - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, white or yellow leaves with green veins.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 10 kg/ha.
+- Soil acidification with sulfur 300 kg/ha.
+
+Sugarcane - Zinc Deficiency
+Symptoms: White bands on leaves, stunted growth, reduced internode length, delayed maturity.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 30-40 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 60 and 90 DAP.
+- Sett treatment with 2% ZnSO4 solution.

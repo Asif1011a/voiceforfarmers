@@ -1,0 +1,293 @@
+=== CROP 29: PUMPKIN ===
+
+Pumpkin - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted vines, small fruits, reduced yield, poor fruit quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).
+- Side dressing with 25 kg N/ha at vine development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Pumpkin - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, small fruits.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at planting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Pumpkin - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit color, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium sulfate 50 kg/ha.
+
+Pumpkin - Calcium Deficiency
+Symptoms: Blossom end rot on fruits, fruit cracking, poor fruit quality, reduced storage life.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture.
+
+Pumpkin - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced fruit size and quality.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300 kg/ha.
+
+=== CROP 30: BOTTLE GOURD (LAUKI) ===
+
+Bottle Gourd - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted vines, thin stems, small fruits, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).
+- Side dressing with 25 kg N/ha at vine development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Bottle Gourd - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, fruit drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at planting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Bottle Gourd - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit quality, bitter fruits.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium nitrate 5 kg/ha as foliar spray.
+
+Bottle Gourd - Calcium Deficiency
+Symptoms: Blossom end rot on fruits, fruit cracking, poor fruit quality, bitter taste.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture.
+
+Bottle Gourd - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300 kg/ha.
+
+=== CROP 31: BITTER GOURD (KARELA) ===
+
+Bitter Gourd - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted vines, thin stems, small fruits, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at planting, 35% at flowering, 35% at fruiting).
+- Side dressing with 25 kg N/ha at vine development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Bitter Gourd - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, fruit drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at planting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Bitter Gourd - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit quality, excessive bitterness.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium sulfate 50 kg/ha.
+
+Bitter Gourd - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced fruit size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300 kg/ha.
+
+Bitter Gourd - Zinc Deficiency
+Symptoms: Small leaves, chlorotic leaves, stunted growth, reduced fruit set, small fruits.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 and 45 DAT.
+- Soil application around plant base.
+
+=== CROP 32: OKRA (BHINDI/LADY FINGER) ===
+
+Okra - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, thin stems, small pods, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 80-100 kg/ha in split doses (30% at sowing, 35% at flowering, 35% at fruiting).
+- Side dressing with 25 kg N/ha at flowering stage.
+- Foliar spray of 1% urea at vegetative stage.
+
+Okra - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, small pods.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 80-100 kg/ha as basal dose.
+- Use SSP 300 kg/ha at sowing.
+- Foliar spray of 2% DAP at flowering stage.
+
+Okra - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, pod drop, poor pod quality, reduced yield.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 60-80 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium sulfate 50 kg/ha.
+
+Okra - Zinc Deficiency
+Symptoms: Small leaves, chlorotic leaves, stunted growth, reduced pod formation.
+Cause: Zinc deficiency.
+Solutions:
+- Apply ZnSO4 20-25 kg/ha as basal application.
+- Foliar spray of 0.5% ZnSO4 at 30 and 45 DAS.
+- Seed treatment with zinc solution.
+
+Okra - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, leaf curling, reduced pod size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 25-30 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 300 kg/ha.
+
+=== CROP 33: SPINACH (PALAK) ===
+
+Spinach - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small leaves, reduced yield, poor quality.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 60-80 kg/ha in split doses (40% at sowing, 30% at 20 DAS, 30% at 35 DAS).
+- Side dressing with 20 kg N/ha at leaf development.
+- Foliar spray of 1% urea at vegetative stage.
+
+Spinach - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, stunted growth, delayed maturity.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 60-80 kg/ha as basal dose.
+- Use SSP 250 kg/ha at sowing.
+- Band placement near seed row.
+
+Spinach - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, poor leaf quality, reduced yield.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 40-50 kg/ha at sowing.
+- Foliar spray of 1% KCl at leaf development stage.
+- Use potassium sulfate 35 kg/ha.
+
+Spinach - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, yellow leaves with green veins, stunted growth.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 5-8 kg/ha.
+- Soil acidification with sulfur 100 kg/ha.
+
+Spinach - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, poor leaf quality, reduced yield.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 20-25 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 250 kg/ha.
+
+=== CROP 34: LETTUCE ===
+
+Lettuce - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, small heads, loose heads, reduced yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 60-80 kg/ha in split doses (30% at transplanting, 35% at 20 DAT, 35% at 35 DAT).
+- Side dressing with 20 kg N/ha at head formation.
+- Foliar spray of 1% urea at vegetative stage.
+
+Lettuce - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed head formation, small heads.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 60-80 kg/ha as basal dose.
+- Use SSP 250 kg/ha at transplanting.
+- Foliar spray of 2% DAP at 20 DAT.
+
+Lettuce - Potassium Deficiency
+Symptoms: Yellowing and browning of leaf margins, tip burn, poor head quality, reduced storage life.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 50-60 kg/ha in split doses.
+- Foliar spray of 1% KCl at head formation stage.
+- Use potassium sulfate 40 kg/ha.
+
+Lettuce - Calcium Deficiency
+Symptoms: Tip burn on inner leaves, brown spots on leaves, poor head quality, bitter taste.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 150-200 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at head formation.
+- Maintain consistent soil moisture.
+
+Lettuce - Iron Deficiency
+Symptoms: Interveinal chlorosis on young leaves, white or yellow leaves, stunted growth.
+Cause: Iron deficiency, common in alkaline soils.
+Solutions:
+- Foliar spray of 0.5% FeSO4 solution.
+- Apply iron chelate (Fe-EDTA) 5-8 kg/ha.
+- Soil acidification with sulfur 100 kg/ha.
+
+=== CROP 35: BELL PEPPER (CAPSICUM) ===
+
+Bell Pepper - Nitrogen Deficiency
+Symptoms: Pale yellow leaves, stunted growth, reduced branching, small fruits, low yield.
+Cause: Nitrogen deficiency.
+Solutions:
+- Apply urea 100-120 kg/ha in split doses (30% at transplanting, 35% at flowering, 35% at fruiting).
+- Side dressing with 30 kg N/ha at fruit set.
+- Foliar spray of 1% urea at vegetative stage.
+
+Bell Pepper - Phosphorus Deficiency
+Symptoms: Dark green or purple leaves, poor root development, delayed flowering, fruit drop.
+Cause: Phosphorus deficiency.
+Solutions:
+- Apply DAP 100-125 kg/ha as basal dose.
+- Use SSP 350 kg/ha at transplanting.
+- Foliar spray of 2% DAP at flowering stage.
+
+Bell Pepper - Potassium Deficiency
+Symptoms: Yellowing of leaf margins, fruit drop, poor fruit color, thin fruit walls, blossom end rot.
+Cause: Potassium deficiency.
+Solutions:
+- Apply MOP 80-100 kg/ha in split doses.
+- Foliar spray of 1% KCl at flowering and fruiting stages.
+- Use potassium nitrate 5 kg/ha as foliar spray.
+
+Bell Pepper - Calcium Deficiency
+Symptoms: Blossom end rot on fruits, tip burn on young leaves, fruit cracking, poor fruit quality.
+Cause: Calcium deficiency.
+Solutions:
+- Apply gypsum 200-250 kg/ha at planting.
+- Foliar spray of 0.5% calcium chloride at fruit set.
+- Maintain consistent soil moisture.
+
+Bell Pepper - Magnesium Deficiency
+Symptoms: Interveinal chlorosis on older leaves, upward curling of leaves, reduced fruit size.
+Cause: Magnesium deficiency.
+Solutions:
+- Apply magnesium sulfate 30-40 kg/ha.
+- Foliar spray of 2% MgSO4 solution.
+- Use dolomitic limestone 400 kg/ha.
